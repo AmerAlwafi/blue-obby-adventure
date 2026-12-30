@@ -1,0 +1,2191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Blue Obby Adventure (3D & 2D)</title>
+    <!-- Built-in copy of the Tailwind styles, so the game still looks right if the Tailwind site is blocked or slow -->
+    <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.visible{visibility:visible}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.bottom-4{bottom:1rem}.left-3{left:.75rem}.left-4{left:1rem}.right-3{right:.75rem}.right-4{right:1rem}.top-3{top:.75rem}.z-20{z-index:20}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-2{margin-bottom:.5rem}.mt-1{margin-top:.25rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-12{height:3rem}.h-16{height:4rem}.h-20{height:5rem}.max-h-\[88vh\]{max-height:88vh}.max-h-\[90vh\]{max-height:90vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-12{width:3rem}.w-16{width:4rem}.w-20{width:5rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-md{max-width:28rem}.max-w-xl{max-width:36rem}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.resize{resize:both}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-3\.5{gap:.875rem}.gap-4{gap:1rem}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.overflow-y-auto{overflow-y:auto}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-4{border-width:4px}.border-amber-100{--tw-border-opacity:1;border-color:rgb(254 243 199/var(--tw-border-opacity,1))}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-amber-300\/40{border-color:rgba(252,211,77,.4)}.border-blue-300\/50{border-color:rgba(147,197,253,.5)}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254/var(--tw-border-opacity,1))}.border-indigo-300{--tw-border-opacity:1;border-color:rgb(165 180 252/var(--tw-border-opacity,1))}.border-lime-200{--tw-border-opacity:1;border-color:rgb(217 249 157/var(--tw-border-opacity,1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211/var(--tw-border-opacity,1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253/var(--tw-border-opacity,1))}.border-slate-500{--tw-border-opacity:1;border-color:rgb(100 116 139/var(--tw-border-opacity,1))}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85/var(--tw-border-opacity,1))}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255/var(--tw-border-opacity,1))}.border-white\/10{border-color:hsla(0,0%,100%,.1)}.border-white\/20{border-color:hsla(0,0%,100%,.2)}.border-white\/30{border-color:hsla(0,0%,100%,.3)}.border-white\/70{border-color:hsla(0,0%,100%,.7)}.border-white\/80{border-color:hsla(0,0%,100%,.8)}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235/var(--tw-bg-opacity,1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105/var(--tw-bg-opacity,1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229/var(--tw-bg-opacity,1))}.bg-indigo-600\/95{background-color:rgba(79,70,229,.95)}.bg-indigo-700{--tw-bg-opacity:1;background-color:rgb(67 56 202/var(--tw-bg-opacity,1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72/var(--tw-bg-opacity,1))}.bg-rose-600\/95{background-color:rgba(225,29,72,.95)}.bg-sky-500{--tw-bg-opacity:1;background-color:rgb(14 165 233/var(--tw-bg-opacity,1))}.bg-sky-500\/95{background-color:rgba(14,165,233,.95)}.bg-sky-600{--tw-bg-opacity:1;background-color:rgb(2 132 199/var(--tw-bg-opacity,1))}.bg-slate-700{--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-slate-800\/60{background-color:rgba(30,41,59,.6)}.bg-slate-800\/90{background-color:rgba(30,41,59,.9)}.bg-slate-800\/95{background-color:rgba(30,41,59,.95)}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-slate-900\/50{background-color:rgba(15,23,42,.5)}.bg-slate-900\/85{background-color:rgba(15,23,42,.85)}.bg-white\/20{background-color:hsla(0,0%,100%,.2)}.bg-gradient-to-b{background-image:linear-gradient(to bottom,var(--tw-gradient-stops))}.from-cyan-400{--tw-gradient-from:#22d3ee var(--tw-gradient-from-position);--tw-gradient-to:rgba(34,211,238,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-emerald-400{--tw-gradient-from:#34d399 var(--tw-gradient-from-position);--tw-gradient-to:rgba(52,211,153,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-lime-500{--tw-gradient-from:#84cc16 var(--tw-gradient-from-position);--tw-gradient-to:rgba(132,204,22,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-rose-500{--tw-gradient-from:#f43f5e var(--tw-gradient-from-position);--tw-gradient-to:rgba(244,63,94,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-sky-400{--tw-gradient-from:#38bdf8 var(--tw-gradient-from-position);--tw-gradient-to:rgba(56,189,248,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-slate-900{--tw-gradient-from:#0f172a var(--tw-gradient-from-position);--tw-gradient-to:rgba(15,23,42,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-blue-500{--tw-gradient-to:rgba(59,130,246,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#3b82f6 var(--tw-gradient-via-position),var(--tw-gradient-to)}.via-indigo-950{--tw-gradient-to:rgba(30,27,75,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#1e1b4b var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-blue-600{--tw-gradient-to:#2563eb var(--tw-gradient-to-position)}.to-blue-700{--tw-gradient-to:#1d4ed8 var(--tw-gradient-to-position)}.to-emerald-700{--tw-gradient-to:#047857 var(--tw-gradient-to-position)}.to-indigo-700{--tw-gradient-to:#4338ca var(--tw-gradient-to-position)}.to-red-700{--tw-gradient-to:#b91c1c var(--tw-gradient-to-position)}.to-slate-900{--tw-gradient-to:#0f172a var(--tw-gradient-to-position)}.to-teal-600{--tw-gradient-to:#0d9488 var(--tw-gradient-to-position)}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.pr-1{padding-right:.25rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-blue-100{--tw-text-opacity:1;color:rgb(219 234 254/var(--tw-text-opacity,1))}.text-emerald-100{--tw-text-opacity:1;color:rgb(209 250 229/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-lime-100{--tw-text-opacity:1;color:rgb(236 252 203/var(--tw-text-opacity,1))}.text-rose-100{--tw-text-opacity:1;color:rgb(255 228 230/var(--tw-text-opacity,1))}.text-sky-100{--tw-text-opacity:1;color:rgb(224 242 254/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.opacity-85{opacity:.85}.ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.blur{--tw-blur:blur(8px)}.blur,.drop-shadow-\[0_6px_0_rgba\(15\2c 23\2c 42\2c 0\.4\)\]{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.drop-shadow-\[0_6px_0_rgba\(15\2c 23\2c 42\2c 0\.4\)\]{--tw-drop-shadow:drop-shadow(0 6px 0 rgba(15,23,42,.4))}.invert{--tw-invert:invert(100%)}.filter,.invert{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-filter{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.ease-out{transition-timing-function:cubic-bezier(0,0,.2,1)}.hover\:bg-slate-900\/75:hover{background-color:rgba(15,23,42,.75)}@media (min-width:640px){.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:gap-2{gap:.5rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-6xl{font-size:3.75rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <style>
+        * {
+            box-sizing: border-box;
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-touch-callout: none;
+        }
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background: #0f172a;
+            touch-action: none;
+        }
+        .btn-3d {
+            transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.12s ease;
+            box-shadow: 0 5px 0 rgba(15, 23, 42, 0.45), 0 10px 20px rgba(0, 0, 0, 0.25);
+        }
+        .btn-3d:active {
+            transform: translateY(4px);
+            box-shadow: 0 1px 0 rgba(15, 23, 42, 0.45), 0 4px 10px rgba(0, 0, 0, 0.25);
+        }
+        .screen {
+            position: fixed;
+            inset: 0;
+            display: none;
+            z-index: 30;
+            overflow-y: auto;
+            touch-action: pan-y;
+        }
+        .screen.active {
+            display: flex;
+            justify-content: safe center;
+        }
+        .modal {
+            position: fixed;
+            inset: 0;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            background: rgba(2, 6, 23, 0.78);
+            backdrop-filter: blur(6px);
+            z-index: 60;
+            padding: 12px;
+        }
+        .modal.open {
+            display: flex;
+        }
+        #game-layer {
+            position: fixed;
+            inset: 0;
+            z-index: 10;
+            display: none;
+        }
+        #game-layer.active {
+            display: block;
+        }
+        #canvas-2d, #canvas-3d-wrap {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+        }
+        #dmg-layer {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 22;
+            overflow: hidden;
+        }
+        .dmg-pop {
+            position: absolute;
+            font-weight: 900;
+            font-size: 18px;
+            text-shadow: 0 2px 0 #0f172a, 0 0 8px rgba(0,0,0,0.6);
+            transform: translate(-50%, -50%);
+            animation: dmgRise 0.75s ease-out forwards;
+            white-space: nowrap;
+        }
+        @keyframes dmgRise {
+            0% { opacity: 1; transform: translate(-50%, -50%) scale(0.85); }
+            25% { opacity: 1; transform: translate(-50%, -85%) scale(1.15); }
+            100% { opacity: 0; transform: translate(-50%, -155%) scale(0.95); }
+        }
+        .toast {
+            position: fixed;
+            top: 68px;
+            left: 50%;
+            transform: translateX(-50%) translateY(-16px);
+            background: rgba(15, 23, 42, 0.94);
+            color: #f8fafc;
+            border: 2px solid rgba(255, 255, 255, 0.25);
+            padding: 8px 18px;
+            border-radius: 9999px;
+            font-weight: 800;
+            font-size: 13px;
+            z-index: 90;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+            white-space: nowrap;
+        }
+        .toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+        @media (max-width: 379px) {
+            #controls { left: 8px; right: 8px; }
+        }
+        #joystick-zone {
+            position: relative;
+            width: 128px;
+            height: 128px;
+            border-radius: 9999px;
+            background: rgba(15, 23, 42, 0.45);
+            border: 3px solid rgba(255, 255, 255, 0.65);
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+            touch-action: none;
+        }
+        #joystick-knob {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: 54px;
+            height: 54px;
+            margin-left: -27px;
+            margin-top: -27px;
+            border-radius: 9999px;
+            background: radial-gradient(circle at 32% 30%, #93c5fd, #2563eb 72%, #1d4ed8);
+            border: 3px solid #ffffff;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+            transform: translate(0px, 0px);
+            transition: transform 0.08s ease-out;
+            pointer-events: none;
+        }
+        #joystick-zone.active #joystick-knob {
+            transition: none;
+        }
+        .nice-scroll {
+            touch-action: pan-y;
+        }
+        .nice-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+        .nice-scroll::-webkit-scrollbar-thumb {
+            background: rgba(148, 163, 184, 0.5);
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body>
+    <div id="toast" class="toast"></div>
+
+    <!-- Dimension Select Screen (3D / 2D) -->
+    <div id="screen-dimension" class="screen active flex-col items-center justify-center p-5 bg-gradient-to-b from-sky-400 via-blue-500 to-indigo-700 text-white">
+        <div class="max-w-xl w-full text-center space-y-6">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/20 border border-white/30 text-xs font-extrabold tracking-wider uppercase">
+                <span>Blue Obby Adventure</span>
+                <span>•</span>
+                <span id="dim-save-summary">0 Wins • Lv.1</span>
+            </div>
+            <h1 class="text-4xl sm:text-6xl font-black tracking-tight drop-shadow-[0_6px_0_rgba(15,23,42,0.4)]">
+                BLUE OBBY<br><span class="text-amber-300">ADVENTURE</span>
+            </h1>
+            <p class="text-blue-100 text-sm sm:text-base font-semibold max-w-md mx-auto">
+                Choose your dimension to play Battle Mode (12 Goblin Levels), Zombie Mode, or Obby Mode.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <button id="btn-choose-3d" type="button" class="btn-3d rounded-3xl bg-gradient-to-b from-cyan-400 to-blue-600 border-4 border-white/80 p-6 text-left">
+                    <div class="text-3xl mb-1">🧊</div>
+                    <div class="text-2xl font-black">3D MODE</div>
+                    <div class="text-xs font-bold text-blue-100 mt-1">Directional cone sword • Thumbstick • 360° arena</div>
+                </button>
+                <button id="btn-choose-2d" type="button" class="btn-3d rounded-3xl bg-gradient-to-b from-emerald-400 to-teal-600 border-4 border-white/80 p-6 text-left">
+                    <div class="text-3xl mb-1">🎮</div>
+                    <div class="text-2xl font-black">2D MODE</div>
+                    <div class="text-xs font-bold text-emerald-100 mt-1">Classic Canvas arena • Side-scroll obby • Fast action</div>
+                </button>
+            </div>
+            <div class="flex items-center justify-center gap-3 pt-2">
+                <button id="btn-open-shop-dim" type="button" class="btn-3d px-5 py-2.5 rounded-2xl bg-amber-400 text-slate-950 font-black text-sm border-2 border-amber-100">
+                    🛒 Gear Shop
+                </button>
+                <button id="btn-reset-save" type="button" class="px-4 py-2.5 rounded-2xl bg-slate-900/50 hover:bg-slate-900/75 text-slate-200 font-bold text-xs border border-white/20">
+                    Reset Save
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mode Select Screen -->
+    <div id="screen-modes" class="screen flex-col items-center justify-center p-5 bg-gradient-to-b from-slate-900 via-indigo-950 to-slate-900 text-white">
+        <div class="max-w-2xl w-full space-y-5">
+            <div class="flex items-center justify-between gap-2">
+                <button id="btn-back-dimension" type="button" class="btn-3d px-4 py-2 rounded-2xl bg-slate-700 border-2 border-slate-500 font-black text-sm">
+                    ← 3D / 2D
+                </button>
+                <div class="flex items-center gap-2 text-xs sm:text-sm font-black">
+                    <span id="mode-dim-badge" class="px-3 py-1.5 rounded-xl bg-blue-600 border border-blue-300/50">3D</span>
+                    <span id="mode-wins-badge" class="px-3 py-1.5 rounded-xl bg-amber-500 text-slate-950">🏆 0</span>
+                    <span id="mode-lvl-badge" class="px-3 py-1.5 rounded-xl bg-emerald-600">Lv.1</span>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <h2 class="text-3xl sm:text-4xl font-black">SELECT MODE</h2>
+                <p class="text-slate-300 text-sm font-semibold mt-1">Start with 25 Base HP & Basic Sword. Earn Wins to unlock Swords & Armor.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+                <button id="btn-mode-battle" type="button" class="btn-3d rounded-3xl bg-gradient-to-b from-rose-500 to-red-700 border-2 border-rose-200 p-5 text-left">
+                    <div class="text-3xl mb-2">⚔️</div>
+                    <div class="text-xl font-black">BATTLE MODE</div>
+                    <div class="text-xs text-rose-100 font-semibold mt-1">12 Goblin levels • Small & Big Goblins • Bosses</div>
+                </button>
+                <button id="btn-mode-zombie" type="button" class="btn-3d rounded-3xl bg-gradient-to-b from-lime-500 to-emerald-700 border-2 border-lime-200 p-5 text-left">
+                    <div class="text-3xl mb-2">🧟</div>
+                    <div class="text-xl font-black">ZOMBIE MODE</div>
+                    <div class="text-xs text-lime-100 font-semibold mt-1">Endless wave survival • Clear waves for Wins</div>
+                </button>
+                <button id="btn-mode-obby" type="button" class="btn-3d rounded-3xl bg-gradient-to-b from-sky-400 to-blue-700 border-2 border-sky-200 p-5 text-left">
+                    <div class="text-3xl mb-2">🏁</div>
+                    <div class="text-xl font-black">OBBY MODE</div>
+                    <div class="text-xs text-sky-100 font-semibold mt-1">Easy / Medium / Hard • Moving & crumbling blocks</div>
+                </button>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
+                <button id="btn-open-levels" type="button" class="btn-3d px-5 py-2.5 rounded-2xl bg-indigo-600 border-2 border-indigo-300 font-black text-sm">
+                    📜 12 Levels
+                </button>
+                <button id="btn-open-shop-modes" type="button" class="btn-3d px-5 py-2.5 rounded-2xl bg-amber-400 text-slate-950 border-2 border-amber-100 font-black text-sm">
+                    🛒 Gear Shop
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Active Game Layer -->
+    <div id="game-layer">
+        <canvas id="canvas-2d"></canvas>
+        <div id="canvas-3d-wrap"></div>
+        <div id="dmg-layer"></div>
+
+        <!-- Top HUD -->
+        <div id="hud" class="fixed top-3 left-3 right-3 z-20 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
+            <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 pointer-events-auto">
+                <button id="btn-hud-menu" type="button" class="btn-3d px-3 py-1.5 rounded-xl bg-slate-800/95 text-white border border-slate-500 font-black text-xs">
+                    ☰ Modes
+                </button>
+                <div class="px-3 py-1.5 rounded-xl bg-slate-900/85 text-white border border-white/20 font-black text-xs flex items-center gap-2">
+                    <span id="hud-mode-label">BATTLE</span>
+                    <span id="hud-sub-label" class="text-amber-300 tabular-nums">Lv.1</span>
+                </div>
+                <div class="px-3 py-1.5 rounded-xl bg-slate-900/85 text-white border border-white/20 font-black text-xs flex items-center gap-2">
+                    <span>❤️ <span id="hud-hp">25/25</span></span>
+                    <span>🏆 <span id="hud-wins">0</span></span>
+                    <span>⭐ Lv.<span id="hud-flvl">1</span></span>
+                </div>
+            </div>
+            <div class="flex items-center gap-1.5 sm:gap-2 pointer-events-auto">
+                <button id="btn-hud-sound" type="button" aria-label="Sound on or off" class="btn-3d px-3 py-1.5 rounded-xl bg-slate-800/95 text-white border border-slate-500 font-black text-xs">🔊</button>
+                <button id="btn-hud-diff" type="button" class="hidden btn-3d px-3 py-1.5 rounded-xl bg-sky-600 text-white border border-sky-200 font-black text-xs">
+                    Easy
+                </button>
+                <button id="btn-hud-levels" type="button" class="btn-3d px-3 py-1.5 rounded-xl bg-indigo-600 text-white border border-indigo-200 font-black text-xs">
+                    Levels
+                </button>
+                <button id="btn-hud-shop" type="button" class="btn-3d px-3 py-1.5 rounded-xl bg-amber-400 text-slate-950 border border-amber-100 font-black text-xs">
+                    🛒 Shop
+                </button>
+            </div>
+        </div>
+
+        <!-- Bottom Touch Controls -->
+        <div id="controls" class="fixed bottom-4 left-4 right-4 z-20 flex items-end justify-between pointer-events-none">
+            <!-- 3D Thumbstick + Aim Turn -->
+            <div id="dpad-3d" class="hidden pointer-events-auto flex items-end gap-2">
+                <div id="joystick-zone" aria-label="Move Joystick">
+                    <div id="joystick-knob"></div>
+                </div>
+                <div class="flex flex-col gap-1.5">
+                    <button data-dir="aimLeft" type="button" class="ctrl-dir btn-3d w-12 h-12 rounded-xl bg-indigo-600/95 border-2 border-indigo-200 text-white text-xs font-extrabold">↺ AIM</button>
+                    <button data-dir="aimRight" type="button" class="ctrl-dir btn-3d w-12 h-12 rounded-xl bg-indigo-600/95 border-2 border-indigo-200 text-white text-xs font-extrabold">AIM ↻</button>
+                </div>
+            </div>
+
+            <!-- 2D Left/Right -->
+            <div id="run-2d" class="hidden pointer-events-auto flex items-center gap-2">
+                <button id="btn-2d-left" type="button" class="btn-3d w-16 h-16 rounded-2xl bg-slate-800/90 border-2 border-white/70 text-white text-2xl font-black">◀</button>
+                <button id="btn-2d-right" type="button" class="btn-3d w-16 h-16 rounded-2xl bg-slate-800/90 border-2 border-white/70 text-white text-2xl font-black">▶</button>
+            </div>
+
+            <!-- Right Action Buttons -->
+            <div class="pointer-events-auto flex items-end gap-3">
+                <button id="btn-jump" type="button" class="btn-3d w-16 h-16 rounded-full bg-sky-500/95 border-4 border-white text-white font-black text-sm">
+                    JUMP
+                </button>
+                <button id="btn-hit" type="button" class="btn-3d w-20 h-20 rounded-full bg-rose-600/95 border-4 border-amber-200 text-white font-black text-base">
+                    ⚔️ HIT
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Level Clear / Outcome Overlay -->
+    <div id="modal-outcome" class="modal">
+        <div class="bg-slate-900 text-white border-2 border-white/20 rounded-3xl p-6 max-w-md w-full text-center space-y-4">
+            <div id="outcome-icon" class="text-5xl">🏆</div>
+            <h3 id="outcome-title" class="text-3xl font-black">LEVEL CLEAR!</h3>
+            <p id="outcome-desc" class="text-slate-300 text-sm font-semibold"></p>
+            <div class="flex flex-wrap items-center justify-center gap-2.5 pt-1">
+                <button id="btn-outcome-next" type="button" class="btn-3d px-5 py-2.5 rounded-2xl bg-emerald-500 text-slate-950 font-black text-sm">
+                    Next Level →
+                </button>
+                <button id="btn-outcome-retry" type="button" class="btn-3d px-4 py-2.5 rounded-2xl bg-sky-600 font-black text-sm">
+                    Replay
+                </button>
+                <button id="btn-outcome-shop" type="button" class="btn-3d px-4 py-2.5 rounded-2xl bg-amber-400 text-slate-950 font-black text-sm">
+                    🛒 Shop
+                </button>
+                <button id="btn-outcome-levels" type="button" class="btn-3d px-4 py-2.5 rounded-2xl bg-indigo-600 font-black text-sm">
+                    Levels
+                </button>
+                <button id="btn-outcome-menu" type="button" class="btn-3d px-4 py-2.5 rounded-2xl bg-slate-700 font-black text-sm">
+                    Modes
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Levels Modal -->
+    <div id="modal-levels" class="modal">
+        <div class="bg-slate-900 text-white border-2 border-white/20 rounded-3xl p-5 max-w-xl w-full space-y-4 max-h-[88vh] flex flex-col">
+            <div class="flex items-center justify-between">
+                <h3 class="text-2xl font-black">12 BATTLE LEVELS</h3>
+                <button id="btn-close-levels" type="button" class="btn-3d w-10 h-10 rounded-xl bg-rose-600 font-black">✕</button>
+            </div>
+            <div id="levels-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 overflow-y-auto nice-scroll pr-1"></div>
+        </div>
+    </div>
+
+    <!-- Gear Shop Modal -->
+    <div id="modal-shop" class="modal">
+        <div class="bg-slate-900 text-white border-2 border-amber-300/40 rounded-3xl p-5 max-w-2xl w-full space-y-4 max-h-[90vh] flex flex-col">
+            <div class="flex items-center justify-between gap-2">
+                <div>
+                    <h3 class="text-2xl font-black text-amber-300">🛒 GEAR SHOP</h3>
+                    <div class="text-xs font-bold text-slate-300">Wins: <span id="shop-wins" class="text-amber-300">0</span> • Fighter Lv.<span id="shop-flvl" class="text-emerald-300">1</span></div>
+                </div>
+                <button id="btn-close-shop" type="button" class="btn-3d w-11 h-11 rounded-xl bg-rose-600 font-black text-lg">✕</button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 overflow-y-auto nice-scroll pr-1">
+                <div class="space-y-2">
+                    <div class="text-sm font-black uppercase tracking-wider text-sky-300">Swords (Damage)</div>
+                    <div id="shop-swords" class="space-y-2"></div>
+                </div>
+                <div class="space-y-2">
+                    <div class="text-sm font-black uppercase tracking-wider text-emerald-300">Armor (Bonus HP & Defense)</div>
+                    <div id="shop-armors" class="space-y-2"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    (function () {
+        'use strict';
+
+        // ---------- Catalog & Progression ----------
+        const STORAGE_KEY = 'blue_obby_adventure_save_v1';
+        const SWORDS = [
+            { id: 'basic', name: 'Basic Sword', dmg: 7, cost: 0, color: '#cbd5e1', reach: 2.8, cone: 1.05 },
+            { id: 'iron', name: 'Iron Blade', dmg: 12, cost: 3, color: '#94a3b8', reach: 3.1, cone: 1.12 },
+            { id: 'gold', name: 'Gold Saber', dmg: 19, cost: 8, color: '#facc15', reach: 3.4, cone: 1.18 },
+            { id: 'diamond', name: 'Diamond Edge', dmg: 29, cost: 16, color: '#38bdf8', reach: 3.7, cone: 1.24 },
+            { id: 'fire', name: 'Inferno Cleaver', dmg: 42, cost: 28, color: '#fb7185', reach: 4.1, cone: 1.32 }
+        ];
+        const ARMORS = [
+            { id: 'none', name: 'Cloth Tunic', bonusHp: 0, def: 0, cost: 0, color: '#2563eb' },
+            { id: 'leather', name: 'Leather Vest', bonusHp: 10, def: 0.1, cost: 2, color: '#a16207' },
+            { id: 'iron', name: 'Iron Plate', bonusHp: 25, def: 0.22, cost: 7, color: '#64748b' },
+            { id: 'gold', name: 'Royal Gold', bonusHp: 45, def: 0.34, cost: 15, color: '#eab308' },
+            { id: 'diamond', name: 'Aegis Diamond', bonusHp: 75, def: 0.48, cost: 26, color: '#06b6d4' }
+        ];
+        const LEVELS = Array.from({ length: 12 }, (_, i) => {
+            const lvl = i + 1;
+            const isBoss = lvl % 4 === 0;
+            return {
+                level: lvl,
+                reqFighterLvl: Math.max(1, Math.floor((lvl - 1) * 0.85) + 1),
+                smallCount: 3 + lvl * 2,
+                bigCount: lvl >= 2 ? Math.floor(lvl / 2) + (isBoss ? 2 : 0) : 0,
+                bossCount: isBoss ? 1 : 0,
+                winsReward: lvl + (isBoss ? 2 : 0),
+                label: isBoss ? `Lv.${lvl} BOSS` : `Lv.${lvl}`
+            };
+        });
+
+        const defaultSave = () => ({
+            engine: '3d',
+            wins: 0,
+            xp: 0,
+            fighterLevel: 1,
+            unlockedLevel: 1,
+            ownedSwords: ['basic'],
+            equippedSword: 'basic',
+            ownedArmors: ['none'],
+            equippedArmor: 'none',
+            obbyDiff: 'easy',
+            muted: false,
+            best: {} // best obby times, for example best['3d-easy']
+        });
+
+        let save = loadSave();
+        function normalizeEngine(val) {
+            return val === '2d' ? '2d' : '3d';
+        }
+        function loadSave() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (!raw) return defaultSave();
+                const parsed = JSON.parse(raw);
+                const merged = Object.assign(defaultSave(), parsed);
+                merged.engine = normalizeEngine(merged.engine);
+                return merged;
+            } catch (_) {
+                return defaultSave();
+            }
+        }
+        function persistSave() {
+            save.engine = normalizeEngine(save.engine);
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(save));
+            } catch (_) {}
+        }
+
+        function getSword() {
+            return SWORDS.find(s => s.id === save.equippedSword) || SWORDS[0];
+        }
+        function getArmor() {
+            return ARMORS.find(a => a.id === save.equippedArmor) || ARMORS[0];
+        }
+        function getMaxHp() {
+            return 25 + (save.fighterLevel - 1) * 5 + getArmor().bonusHp;
+        }
+        function xpNeeded(lvl) {
+            return 35 + (lvl - 1) * 20;
+        }
+
+        // ---------- App & Input State ----------
+        const state = {
+            engine: normalizeEngine(save.engine), // '3d' | '2d'
+            mode: 'battle', // 'battle' | 'zombie' | 'obby'
+            battleLevel: 1,
+            zombieWave: 1,
+            running: false,
+            paused: false,
+            returnToOutcomeAfterShop: false
+        };
+        let dimension = state.engine;
+        let mode = state.mode;
+        let battleLevel = state.battleLevel;
+        let zombieWave = state.zombieWave;
+        let gameRunning = state.running;
+        let fightPaused = state.paused;
+        let returnToOutcomeAfterShop = state.returnToOutcomeAfterShop;
+        let dom = {};
+
+        // 2D State
+        let ctx2d = null;
+        let p2 = { x: 200, y: 300, vx: 0, vy: 0, w: 32, h: 44, hp: 25, facing: 1, onGround: false, swing: 0 };
+        let enemies2 = [];
+        let obby2 = { platforms: [], hazards: [], checkpoints: [], goal: null, spawnX: 80, spawnY: 260, deaths: 0, timer: 0 };
+        let waveKills2 = 0;
+        let waveTarget2 = 6;
+        let spawnTimer2 = 0;
+
+        // 3D State
+        let threeReady = false;
+        let threeFailed = false;
+        // True only when 3D is chosen AND it works on this device
+        function use3D() {
+            return normalizeEngine(state.engine) === '3d' && threeReady;
+        }
+        let scene3 = null;
+        let camera3 = null;
+        let renderer3 = null;
+        let arenaGroup3 = null;
+        let obbyGroup3 = null;
+        let playerGroup3 = null;
+        let swordPivot3 = null;
+        let aimConeMesh3 = null;
+        let slashArcMesh3 = null;
+        let enemyMeshes3 = [];
+        let enemies3 = [];
+        let obbyBlocks3 = [];
+        let ridingBlock3 = null; // the block the player is standing on
+        let p3 = { x: 0, y: 0, z: 0, vx: 0, vy: 0, vz: 0, hp: 25, facingAngle: 0, onGround: true, checkpoint: { x: 0, y: 0, z: 0, index: 0 }, deaths: 0, timer: 0 };
+        let waveKills3 = 0;
+        let waveTarget3 = 6;
+        let battleQueue3 = []; // goblins still waiting to join the fight
+        let nextGroupTimer3 = 0;
+        let spawnTimer3 = 0;
+
+        // Shared Combat & Input State
+        let swordCooldown = 0;
+        let swordSwingTimer = 0;
+        let screenShake = 0;
+        let jumpQueued = false;
+        let isAimDragging3d = false;
+        let aimPointerId = null;
+        let lastAimPointerX = 0;
+        const input = { left: false, right: false, up: false, down: false, aimLeft: false, aimRight: false };
+        const joy = { active: false, pointerId: null, x: 0, y: 0, maxRadius: 36 };
+
+        function normalizeAngle(a) {
+            while (a > Math.PI) a -= Math.PI * 2;
+            while (a < -Math.PI) a += Math.PI * 2;
+            return a;
+        }
+        function vectorToFacingAngle(dx, dz) {
+            return Math.atan2(dx, dz);
+        }
+        let toastTimer = null;
+        function showToast(msg) {
+            if (!dom.toast) return;
+            dom.toast.textContent = msg;
+            dom.toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => dom.toast.classList.remove('show'), 1900);
+        }
+        function spawnDmgPop(text, x, y, color) {
+            if (!dom.dmgLayer) return;
+            const el = document.createElement('div');
+            el.className = 'dmg-pop';
+            el.textContent = text;
+            el.style.left = `${Math.max(24, Math.min(window.innerWidth - 24, x))}px`;
+            el.style.top = `${Math.max(48, Math.min(window.innerHeight - 48, y))}px`;
+            el.style.color = color || '#ffffff';
+            dom.dmgLayer.appendChild(el);
+            setTimeout(() => el.remove(), 760);
+        }
+
+        // ---------- Sound Effects (made in code, no sound files needed) ----------
+        let audioCtx = null;
+        function unlockAudio() {
+            const AC = window.AudioContext || window.webkitAudioContext;
+            if (!AC) return;
+            try {
+                if (!audioCtx) audioCtx = new AC();
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+            } catch (_) {}
+        }
+        // Each note: [start pitch, end pitch, seconds, delay, wave type, volume]
+        const SOUNDS = {
+            swing: [[520, 180, 0.1, 0, 'triangle', 0.1]],
+            hit: [[240, 80, 0.12, 0, 'square', 0.12]],
+            jump: [[280, 620, 0.16, 0, 'square', 0.07]],
+            hurt: [[200, 60, 0.22, 0, 'sawtooth', 0.12]],
+            fall: [[500, 90, 0.4, 0, 'triangle', 0.14]],
+            checkpoint: [[660, 660, 0.1, 0, 'square', 0.08], [990, 990, 0.18, 0.1, 'square', 0.08]],
+            buy: [[880, 880, 0.08, 0, 'square', 0.08], [1320, 1320, 0.16, 0.08, 'square', 0.08]],
+            levelUp: [[523, 523, 0.1, 0, 'square', 0.08], [784, 784, 0.1, 0.1, 'square', 0.08], [1046, 1046, 0.2, 0.2, 'square', 0.08]],
+            win: [[523, 523, 0.14, 0, 'square', 0.1], [659, 659, 0.14, 0.14, 'square', 0.1], [784, 784, 0.14, 0.28, 'square', 0.1], [1046, 1046, 0.4, 0.42, 'square', 0.1]],
+            lose: [[392, 392, 0.2, 0, 'triangle', 0.16], [330, 330, 0.2, 0.2, 'triangle', 0.16], [262, 196, 0.5, 0.4, 'triangle', 0.16]]
+        };
+        function playSound(name) {
+            if (save.muted || !audioCtx || audioCtx.state !== 'running') return;
+            SOUNDS[name].forEach(([from, to, secs, delay, type, vol]) => {
+                const t = audioCtx.currentTime + delay;
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = type;
+                osc.frequency.setValueAtTime(from, t);
+                osc.frequency.exponentialRampToValueAtTime(to, t + secs);
+                gain.gain.setValueAtTime(vol, t);
+                gain.gain.exponentialRampToValueAtTime(0.001, t + secs);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start(t);
+                osc.stop(t + secs + 0.02);
+            });
+        }
+
+        // ---------- Obby Timer ----------
+        function formatTime(sec) {
+            const tenths = Math.floor(sec * 10);
+            const m = Math.floor(tenths / 600);
+            return `${m}:${String(Math.floor((tenths % 600) / 10)).padStart(2, '0')}.${tenths % 10}`;
+        }
+        function bestKey() {
+            return `${use3D() ? '3d' : '2d'}-${save.obbyDiff}`;
+        }
+        function finishObby(time) {
+            const reward = save.obbyDiff === 'hard' ? 4 : save.obbyDiff === 'medium' ? 2 : 1;
+            save.wins += reward;
+            const old = save.best[bestKey()];
+            const isBest = !old || time < old;
+            if (isBest) save.best[bestKey()] = time;
+            persistSave();
+            const bestText = isBest ? (old ? `New best! Old best: ${formatTime(old)}.` : 'First best time saved!') : `Best: ${formatTime(old)}.`;
+            openOutcome(true, `${use3D() ? '3D' : '2D'} Obby cleared (${save.obbyDiff.toUpperCase()}) in ${formatTime(time)}! ${bestText} Earned +${reward} Wins.`);
+        }
+
+        function setEngine(nextEngine) {
+            const normalized = normalizeEngine(nextEngine);
+            state.engine = normalized;
+            dimension = normalized;
+            save.engine = normalized;
+            persistSave();
+            syncEngineView();
+            refreshBadges();
+        }
+
+        function syncEngineView() {
+            const activeEngine = normalizeEngine(state.engine);
+            state.engine = activeEngine;
+            dimension = activeEngine;
+
+            const is3d = activeEngine === '3d';
+            if (is3d) {
+                const ok = initThreeIfNeeded();
+                if (ok && dom.canvas2d && dom.canvas3dWrap) {
+                    dom.canvas2d.style.display = 'none';
+                    dom.canvas3dWrap.style.display = 'block';
+                    if (renderer3 && renderer3.domElement) {
+                        renderer3.domElement.style.display = 'block';
+                    }
+                    if (dom.dpad3d) dom.dpad3d.classList.remove('hidden');
+                    if (dom.run2d) dom.run2d.classList.add('hidden');
+                } else if (dom.canvas2d && dom.canvas3dWrap) {
+                    // Keep state.engine as '3d' in storage/state; only hide unavailable WebGL wrapper
+                    dom.canvas3dWrap.style.display = 'none';
+                    dom.canvas2d.style.display = 'block';
+                    if (dom.dpad3d) dom.dpad3d.classList.add('hidden');
+                    if (dom.run2d) dom.run2d.classList.remove('hidden');
+                }
+            } else {
+                if (dom.canvas3dWrap) dom.canvas3dWrap.style.display = 'none';
+                if (renderer3 && renderer3.domElement) {
+                    renderer3.domElement.style.display = 'none';
+                }
+                if (dom.canvas2d) dom.canvas2d.style.display = 'block';
+                if (dom.dpad3d) dom.dpad3d.classList.add('hidden');
+                if (dom.run2d) dom.run2d.classList.remove('hidden');
+            }
+        }
+
+        function showScreen(id) {
+            document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+            dom.gameLayer.classList.remove('active');
+            const target = document.getElementById(id);
+            if (target) target.classList.add('active');
+            syncEngineView();
+            refreshBadges();
+        }
+
+        function refreshBadges() {
+            const activeEngine = normalizeEngine(state.engine);
+            const sum = `${save.wins} Wins • Lv.${save.fighterLevel} • ${activeEngine.toUpperCase()}`;
+            if (dom.dimSaveSummary) dom.dimSaveSummary.textContent = sum;
+            if (dom.modeDimBadge) dom.modeDimBadge.textContent = activeEngine.toUpperCase();
+            if (dom.modeWinsBadge) dom.modeWinsBadge.textContent = `🏆 ${save.wins}`;
+            if (dom.modeLvlBadge) dom.modeLvlBadge.textContent = `Lv.${save.fighterLevel}`;
+            if (dom.shopWins) dom.shopWins.textContent = save.wins;
+            if (dom.shopFlvl) dom.shopFlvl.textContent = save.fighterLevel;
+            if (dom.hudWins) dom.hudWins.textContent = save.wins;
+            if (dom.hudFlvl) dom.hudFlvl.textContent = save.fighterLevel;
+            if (dom.hudDiff) {
+                const label = save.obbyDiff.charAt(0).toUpperCase() + save.obbyDiff.slice(1);
+                dom.hudDiff.textContent = label;
+            }
+        }
+
+        // ---------- 3D Engine Setup ----------
+        function initThreeIfNeeded() {
+            if (threeReady) return true; // already set up, keep using it
+            if (threeFailed) return false;
+            if (typeof THREE === 'undefined') { threeFailed = true; return false; }
+            try {
+                scene3 = new THREE.Scene();
+                scene3.background = new THREE.Color(0x38bdf8);
+                scene3.fog = new THREE.FogExp2(0x38bdf8, 0.012);
+
+                const w = window.innerWidth || 800;
+                const h = window.innerHeight || 600;
+                camera3 = new THREE.PerspectiveCamera(55, w / h, 0.1, 220);
+                camera3.position.set(0, 14, 16);
+
+                renderer3 = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'default' });
+                renderer3.setSize(w, h);
+                renderer3.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+                dom.canvas3dWrap.innerHTML = '';
+                dom.canvas3dWrap.appendChild(renderer3.domElement);
+
+                const hemi = new THREE.HemisphereLight(0xffffff, 0x1e293b, 1.05);
+                scene3.add(hemi);
+                const dir = new THREE.DirectionalLight(0xffffff, 0.85);
+                dir.position.set(16, 28, 12);
+                scene3.add(dir);
+
+                arenaGroup3 = new THREE.Group();
+                obbyGroup3 = new THREE.Group();
+                scene3.add(arenaGroup3);
+                scene3.add(obbyGroup3);
+
+                buildArena3D();
+                buildPlayer3D();
+                threeReady = true;
+                return true;
+            } catch (err) {
+                console.warn('3D init failed, falling back to 2D:', err);
+                threeReady = false;
+                threeFailed = true;
+                return false;
+            }
+        }
+
+        function buildArena3D() {
+            arenaGroup3.clear();
+            const floorGeo = new THREE.CylinderGeometry(18, 19, 1.4, 36);
+            const floorMat = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.7 });
+            const floor = new THREE.Mesh(floorGeo, floorMat);
+            floor.position.y = -0.7;
+            arenaGroup3.add(floor);
+
+            const ringGeo = new THREE.RingGeometry(17.2, 18.1, 36);
+            const ringMat = new THREE.MeshBasicMaterial({ color: 0x38bdf8, side: THREE.DoubleSide });
+            const ring = new THREE.Mesh(ringGeo, ringMat);
+            ring.rotation.x = -Math.PI / 2;
+            ring.position.y = 0.04;
+            arenaGroup3.add(ring);
+        }
+
+        function buildPlayer3D() {
+            playerGroup3 = new THREE.Group();
+            const armor = getArmor();
+            const sword = getSword();
+
+            const body = new THREE.Mesh(
+                new THREE.BoxGeometry(1.1, 1.4, 0.75),
+                new THREE.MeshStandardMaterial({ color: armor.color })
+            );
+            body.position.y = 0.9;
+            playerGroup3.add(body);
+
+            const head = new THREE.Mesh(
+                new THREE.BoxGeometry(0.9, 0.9, 0.9),
+                new THREE.MeshStandardMaterial({ color: 0x3b82f6 })
+            );
+            head.position.y = 2.05;
+            playerGroup3.add(head);
+
+            // Sword pivot extending forward (+Z in local space)
+            swordPivot3 = new THREE.Group();
+            swordPivot3.position.set(0.68, 1.1, 0.15);
+            const blade = new THREE.Mesh(
+                new THREE.BoxGeometry(0.18, 0.16, 2.0),
+                new THREE.MeshStandardMaterial({ color: sword.color, emissive: sword.color, emissiveIntensity: 0.25 })
+            );
+            blade.position.z = 1.05;
+            swordPivot3.add(blade);
+            playerGroup3.add(swordPivot3);
+
+            // Forward aiming cone indicator (strict directional wedge)
+            const coneGeo = new THREE.CircleGeometry(sword.reach, 18, -sword.cone * 0.5, sword.cone);
+            const coneMat = new THREE.MeshBasicMaterial({
+                color: 0xfde047,
+                transparent: true,
+                opacity: 0.22,
+                side: THREE.DoubleSide
+            });
+            aimConeMesh3 = new THREE.Mesh(coneGeo, coneMat);
+            aimConeMesh3.rotation.x = -Math.PI / 2;
+            aimConeMesh3.rotation.z = -Math.PI / 2;
+            aimConeMesh3.position.y = 0.08;
+            playerGroup3.add(aimConeMesh3);
+
+            // Directional slash arc mesh
+            const arcGeo = new THREE.RingGeometry(1.1, sword.reach + 0.35, 20, 1, -sword.cone * 0.5, sword.cone);
+            const arcMat = new THREE.MeshBasicMaterial({
+                color: 0xffffff,
+                transparent: true,
+                opacity: 0.0,
+                side: THREE.DoubleSide
+            });
+            slashArcMesh3 = new THREE.Mesh(arcGeo, arcMat);
+            slashArcMesh3.rotation.x = -Math.PI / 2;
+            slashArcMesh3.rotation.z = -Math.PI / 2;
+            slashArcMesh3.position.y = 0.18;
+            playerGroup3.add(slashArcMesh3);
+
+            scene3.add(playerGroup3);
+        }
+
+        function refreshPlayerGear3D() {
+            if (!threeReady || !playerGroup3) return;
+            scene3.remove(playerGroup3);
+            buildPlayer3D();
+        }
+
+        function clearEnemies3D() {
+            enemyMeshes3.forEach(m => scene3.remove(m));
+            enemyMeshes3 = [];
+            enemies3 = [];
+        }
+
+        // Shared shapes and colors, so many monsters stay fast to draw
+        let boxGeo3 = null;
+        const matCache3 = {};
+        function part3D(parent, color, x, y, z, w, h, d) {
+            if (!boxGeo3) boxGeo3 = new THREE.BoxGeometry(1, 1, 1);
+            if (!matCache3[color]) matCache3[color] = new THREE.MeshStandardMaterial({ color });
+            const m = new THREE.Mesh(boxGeo3, matCache3[color]);
+            m.position.set(x, y, z);
+            m.scale.set(w, h, d);
+            parent.add(m);
+            return m;
+        }
+        function addMonsterBody3D(group, color, scale, isZombie, isBig, isBoss) {
+            const g = new THREE.Group();
+            g.scale.setScalar(scale);
+            group.add(g);
+            const clothes = isZombie ? 0x475569 : 0x78350f;
+            part3D(g, clothes, -0.22, 0.17, 0, 0.3, 0.34, 0.36);       // legs
+            part3D(g, clothes, 0.22, 0.17, 0, 0.3, 0.34, 0.36);
+            part3D(g, clothes, 0, 0.6, 0, 0.84, 0.54, 0.56);           // body
+            part3D(g, color, 0, 1.2, 0.04, 0.88, 0.68, 0.74);          // head
+            const eye = isZombie ? 0xffffff : 0xfde047;
+            part3D(g, eye, -0.2, 1.27, 0.42, 0.2, 0.18, 0.05);         // eyes
+            part3D(g, eye, 0.2, 1.27, 0.42, 0.2, isZombie ? 0.1 : 0.18, 0.05);
+            part3D(g, 0x0f172a, -0.18, 1.26, 0.45, 0.08, 0.09, 0.04);
+            part3D(g, 0x0f172a, 0.18, 1.26, 0.45, 0.08, 0.09, 0.04);
+            part3D(g, 0x0f172a, 0, 1.0, 0.42, 0.42, 0.1, 0.04);        // mouth
+            part3D(g, 0xffffff, -0.11, 1.02, 0.44, 0.07, 0.08, 0.04);  // teeth
+            if (!isZombie) part3D(g, 0xffffff, 0.11, 1.02, 0.44, 0.07, 0.08, 0.04);
+            if (isZombie) {
+                part3D(g, color, -0.54, 0.76, 0.34, 0.22, 0.22, 0.85); // arms reaching forward
+                part3D(g, color, 0.54, 0.76, 0.34, 0.22, 0.22, 0.85);
+            } else {
+                part3D(g, color, -0.54, 0.56, 0.06, 0.22, 0.56, 0.24); // arms
+                part3D(g, color, 0.54, 0.56, 0.06, 0.22, 0.56, 0.24);
+                part3D(g, color, -0.58, 1.3, 0, 0.36, 0.16, 0.12).rotation.z = -0.35; // pointy ears
+                part3D(g, color, 0.58, 1.3, 0, 0.36, 0.16, 0.12).rotation.z = 0.35;
+                if (isBig && !isBoss) {
+                    part3D(g, 0xf8fafc, -0.25, 1.62, 0.1, 0.12, 0.24, 0.12); // horns
+                    part3D(g, 0xf8fafc, 0.25, 1.62, 0.1, 0.12, 0.24, 0.12);
+                }
+            }
+            if (isBoss) {                                              // crown
+                part3D(g, 0xfacc15, 0, 1.6, 0.04, 0.8, 0.14, 0.66);
+                [-0.3, 0, 0.3].forEach(px => part3D(g, 0xfacc15, px, 1.74, 0.3, 0.13, 0.18, 0.13));
+            }
+        }
+
+        function spawnEnemy3D(kind) {
+            const isZombie = mode === 'zombie';
+            const isBoss = kind === 'boss';
+            const isBig = kind === 'big' || isBoss;
+
+            const angle = Math.random() * Math.PI * 2;
+            const dist = 13.5 + Math.random() * 2.5;
+            const x = Math.cos(angle) * dist;
+            const z = Math.sin(angle) * dist;
+
+            const hpScale = isZombie ? 1 + (zombieWave - 1) * 0.22 : 1 + (battleLevel - 1) * 0.18;
+            const hp = isBoss ? Math.round(95 * hpScale) : isBig ? Math.round(36 * hpScale) : Math.round(14 * hpScale);
+            const dmg = isBoss ? 12 : isBig ? 7 : 3;
+            const speed = isBoss ? 0.055 : isBig ? 0.075 : 0.115;
+            const xp = isBoss ? 30 : isBig ? 14 : 6;
+
+            const group = new THREE.Group();
+            const color = isZombie ? (isBig ? 0x15803d : 0x65a30d) : (isBoss ? 0x991b1b : isBig ? 0xb91c1c : 0x22c55e);
+            const scale = isBoss ? 2.0 : isBig ? 1.45 : 0.95;
+
+            addMonsterBody3D(group, color, scale, isZombie, isBig, isBoss);
+
+            // Health bar above enemy
+            const barBg = new THREE.Mesh(
+                new THREE.PlaneGeometry(1.5 * scale, 0.22),
+                new THREE.MeshBasicMaterial({ color: 0x0f172a, side: THREE.DoubleSide })
+            );
+            const bar = new THREE.Group();
+            bar.position.y = 2.1 * scale;
+            group.add(bar);
+            bar.add(barBg);
+
+            const barFill = new THREE.Mesh(
+                new THREE.PlaneGeometry(1.42 * scale, 0.16),
+                new THREE.MeshBasicMaterial({ color: 0xef4444, side: THREE.DoubleSide })
+            );
+            barFill.position.z = 0.02;
+            bar.add(barFill);
+
+            group.position.set(x, 0, z);
+            scene3.add(group);
+            enemyMeshes3.push(group);
+
+            enemies3.push({
+                kind, isZombie, isBoss, isBig,
+                x, z, hp, maxHp: hp, dmg, speed, xp,
+                hitCd: 0, knockVx: 0, knockVz: 0, size: 1.1 * scale,
+                group, bar, barFill, baseBarW: 1.42 * scale
+            });
+        }
+
+        function spawnNextGroup3D() {
+            const size = 3 + Math.floor(battleLevel / 4); // 3 at a time, up to 6 on level 12
+            battleQueue3.splice(0, size).forEach(kind => spawnEnemy3D(kind));
+            nextGroupTimer3 = 7;
+        }
+
+        function buildObby3D() {
+            arenaGroup3.visible = false;
+            obbyGroup3.visible = true;
+            clearEnemies3D();
+            obbyBlocks3.forEach(b => obbyGroup3.remove(b.mesh));
+            obbyBlocks3 = [];
+
+            const diff = save.obbyDiff;
+            const gapScale = diff === 'hard' ? 1.35 : diff === 'medium' ? 1.15 : 1.0;
+            const count = diff === 'hard' ? 14 : diff === 'medium' ? 11 : 9;
+
+            let zCursor = 0;
+            let yCursor = 0;
+            for (let i = 0; i < count; i++) {
+                const isStart = i === 0;
+                const isGoal = i === count - 1;
+                const isMoving = !isStart && !isGoal && i % 3 === 0;
+                const isCrumble = !isStart && !isGoal && diff !== 'easy' && i % 4 === 2;
+                const color = isGoal ? 0xfacc15 : isStart ? 0x22c55e : isCrumble ? 0xf97316 : isMoving ? 0xa855f7 : 0x3b82f6;
+
+                const mesh = new THREE.Mesh(
+                    new THREE.BoxGeometry(5.2, 1.0, 5.2),
+                    new THREE.MeshStandardMaterial({ color })
+                );
+                mesh.position.set(0, yCursor, zCursor);
+                obbyGroup3.add(mesh);
+
+                // Checkpoint flag on blocks 5 and 9 (never on moving or crumbling ones)
+                let flag = null;
+                if (i > 0 && i % 4 === 0 && !isGoal && !isMoving && !isCrumble) {
+                    part3D(mesh, 0xf8fafc, 2.1, 1.6, -2.1, 0.14, 2.2, 0.14);
+                    flag = new THREE.Mesh(
+                        new THREE.BoxGeometry(1.1, 0.7, 0.08),
+                        new THREE.MeshStandardMaterial({ color: 0xef4444 })
+                    );
+                    flag.position.set(1.5, 2.3, -2.1);
+                    mesh.add(flag);
+                }
+
+                obbyBlocks3.push({
+                    mesh,
+                    baseX: 0, baseY: yCursor, baseZ: zCursor,
+                    isMoving, isCrumble, isGoal, index: i, flag,
+                    phase: i * 1.1,
+                    crumbleTimer: 0, fallen: false, respawnTimer: 0
+                });
+
+                zCursor -= 8.2 * gapScale;
+                if (i % 2 === 1) yCursor += 0.6;
+            }
+
+            p3.x = 0; p3.y = 1.2; p3.z = 0;
+            p3.vx = 0; p3.vy = 0; p3.vz = 0;
+            p3.checkpoint = { x: 0, y: 1.2, z: 0, index: 0 };
+            p3.deaths = 0;
+            p3.timer = 0;
+            ridingBlock3 = null;
+        }
+
+        // ---------- 2D Engine Setup ----------
+        function buildObby2D() {
+            const diff = save.obbyDiff;
+            const gap = diff === 'hard' ? 130 : diff === 'medium' ? 105 : 85;
+            obby2.platforms = [
+                { x: 30, y: 380, w: 170, h: 28, color: '#22c55e' }
+            ];
+            let cx = 240, cy = 360;
+            for (let i = 0; i < 9; i++) {
+                const moving = diff !== 'easy' && i % 3 === 1;
+                obby2.platforms.push({
+                    x: cx, y: cy, w: moving ? 110 : 135, h: 24,
+                    color: moving ? '#a855f7' : '#3b82f6',
+                    moving, baseY: cy, phase: i,
+                    checkpoint: i === 3 || i === 6, reached: false
+                });
+                cx += gap + 90;
+                cy = Math.max(210, Math.min(410, cy + (i % 2 === 0 ? -36 : 30)));
+            }
+            obby2.goal = { x: cx + 30, y: cy - 60, w: 46, h: 70 };
+            obby2.platforms.push({ x: cx, y: cy + 10, w: 140, h: 28, color: '#facc15' });
+            p2.x = 70; p2.y = 320; p2.vx = 0; p2.vy = 0; p2.onGround = false;
+            obby2.deaths = 0; obby2.timer = 0;
+            obby2.spawnX = 70; obby2.spawnY = 320;
+        }
+
+        // Push enemies apart so they do not hide inside each other
+        function spreadEnemies2D(dt) {
+            for (let i = 0; i < enemies2.length; i++) {
+                for (let j = i + 1; j < enemies2.length; j++) {
+                    const a = enemies2[i], b = enemies2[j];
+                    const gap = (b.x + b.w * 0.5) - (a.x + a.w * 0.5);
+                    const want = (a.w + b.w) * 0.42;
+                    if (Math.abs(gap) >= want) continue;
+                    const push = (want - Math.abs(gap)) * 0.12 * dt * (gap >= 0 ? 1 : -1);
+                    a.x -= push;
+                    b.x += push;
+                }
+            }
+        }
+        function spreadEnemies3D(dt) {
+            for (let i = 0; i < enemies3.length; i++) {
+                for (let j = i + 1; j < enemies3.length; j++) {
+                    const a = enemies3[i], b = enemies3[j];
+                    const dx = b.x - a.x, dz = b.z - a.z;
+                    const d = Math.hypot(dx, dz) || 0.01;
+                    const want = (a.size + b.size) * 0.55;
+                    if (d >= want) continue;
+                    const push = (want - d) * 0.1 * dt;
+                    a.x -= dx / d * push; a.z -= dz / d * push;
+                    b.x += dx / d * push; b.z += dz / d * push;
+                }
+            }
+        }
+
+        function spawnEnemy2D(kind) {
+            const isZombie = mode === 'zombie';
+            const isBoss = kind === 'boss';
+            const isBig = kind === 'big' || isBoss;
+            const side = Math.random() < 0.5 ? -1 : 1;
+            const w = window.innerWidth || 800;
+            // Line up behind anyone already waiting on that side
+            const waiting = enemies2.filter(e => side < 0 ? e.x < 0 : e.x > w).length;
+            const x = side < 0 ? -30 - waiting * 44 : w + 30 + waiting * 44;
+            const groundY = (window.innerHeight || 600) - 95;
+            const hpScale = isZombie ? 1 + (zombieWave - 1) * 0.22 : 1 + (battleLevel - 1) * 0.18;
+            const hp = isBoss ? Math.round(100 * hpScale) : isBig ? Math.round(38 * hpScale) : Math.round(14 * hpScale);
+            const dmg = isBoss ? 12 : isBig ? 7 : 3;
+            const speed = isBoss ? 1.4 : isBig ? 2.0 : 3.0;
+            const xp = isBoss ? 30 : isBig ? 14 : 6;
+            enemies2.push({
+                kind, isZombie, isBoss, isBig,
+                x, y: groundY - (isBoss ? 72 : isBig ? 54 : 38),
+                w: isBoss ? 64 : isBig ? 46 : 32,
+                h: isBoss ? 72 : isBig ? 54 : 38,
+                hp, maxHp: hp, dmg, speed, xp, hitCd: 0, knockVx: 0
+            });
+        }
+        function startBattleLevel(lvlOverride) {
+            startSession('battle', lvlOverride || battleLevel);
+        }
+        function startZombieMode(waveOverride) {
+            if (typeof waveOverride === 'number') zombieWave = state.zombieWave = waveOverride;
+            startSession('zombie');
+        }
+        function startObbyMode() {
+            startSession('obby');
+        }
+
+        // ---------- Mode & Level Starters ----------
+        function startSession(selectedMode, lvlOverride) {
+            const activeEngine = normalizeEngine(state.engine);
+            save.engine = activeEngine;
+            persistSave();
+
+            mode = selectedMode;
+            state.mode = selectedMode;
+            fightPaused = false; // Critical fix: always reset pause when starting a level
+            state.paused = false;
+            returnToOutcomeAfterShop = false;
+            state.returnToOutcomeAfterShop = false;
+            closeModal('modal-outcome');
+            closeModal('modal-levels');
+            closeModal('modal-shop');
+            releaseAllInputs();
+
+            document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+            dom.gameLayer.classList.add('active');
+            gameRunning = true;
+            state.running = true;
+
+            const maxHp = getMaxHp();
+            if (lvlOverride) {
+                battleLevel = lvlOverride;
+                state.battleLevel = lvlOverride;
+            }
+            if (mode === 'zombie' && !lvlOverride) {
+                zombieWave = state.zombieWave || 1;
+            }
+
+            const isObby = mode === 'obby';
+            dom.hudDiff.classList.toggle('hidden', !isObby);
+            dom.hudLevels.classList.toggle('hidden', mode !== 'battle');
+            dom.btnHit.classList.toggle('hidden', isObby);
+
+            syncEngineView();
+
+            if (activeEngine === '3d' && threeReady) {
+                refreshPlayerGear3D();
+
+                p3.hp = maxHp;
+                p3.facingAngle = 0;
+
+                if (isObby) {
+                    buildObby3D();
+                } else {
+                    arenaGroup3.visible = true;
+                    obbyGroup3.visible = false;
+                    clearEnemies3D();
+                    p3.x = 0; p3.y = 0; p3.z = 0; p3.vx = 0; p3.vy = 0; p3.vz = 0;
+                    if (mode === 'battle') {
+                        const cfg = LEVELS[battleLevel - 1] || LEVELS[0];
+                        waveTarget3 = cfg.smallCount + cfg.bigCount + cfg.bossCount;
+                        waveKills3 = 0;
+                        // Goblins arrive in small groups: big ones spread through the level, boss last
+                        battleQueue3 = Array(cfg.smallCount).fill('small');
+                        for (let i = 0; i < cfg.bigCount; i++) {
+                            battleQueue3.splice(Math.round((i + 1) * battleQueue3.length / (cfg.bigCount + 1)) + 1, 0, 'big');
+                        }
+                        for (let i = 0; i < cfg.bossCount; i++) battleQueue3.push('boss');
+                        spawnNextGroup3D();
+                    } else {
+                        waveTarget3 = 6;
+                        waveKills3 = 0;
+                        spawnTimer3 = 0;
+                        for (let i = 0; i < 4; i++) spawnEnemy3D(i === 3 ? 'big' : 'small');
+                    }
+                }
+            } else {
+                dom.canvas2d.style.display = 'block';
+                dom.canvas3dWrap.style.display = 'none';
+                dom.dpad3d.classList.add('hidden');
+                dom.run2d.classList.remove('hidden');
+
+                p2.hp = maxHp;
+                p2.swing = 0;
+                enemies2 = [];
+
+                if (isObby) {
+                    buildObby2D();
+                } else if (mode === 'battle') {
+                    const cfg = LEVELS[battleLevel - 1] || LEVELS[0];
+                    waveTarget2 = cfg.smallCount + cfg.bigCount + cfg.bossCount;
+                    waveKills2 = 0;
+                    for (let i = 0; i < cfg.smallCount; i++) spawnEnemy2D('small');
+                    for (let i = 0; i < cfg.bigCount; i++) spawnEnemy2D('big');
+                    for (let i = 0; i < cfg.bossCount; i++) spawnEnemy2D('boss');
+                } else {
+                    waveTarget2 = 6;
+                    waveKills2 = 0;
+                    spawnTimer2 = 0;
+                    for (let i = 0; i < 4; i++) spawnEnemy2D(i === 3 ? 'big' : 'small');
+                }
+            }
+
+            updateHudLabels();
+        }
+
+        function updateHudLabels() {
+            dom.hudModeLabel.textContent = mode.toUpperCase();
+            if (mode === 'battle') {
+                const left = use3D() ? enemies3.length + battleQueue3.length : enemies2.length;
+                dom.hudSubLabel.textContent = `${(LEVELS[battleLevel - 1] || LEVELS[0]).label} • ${left} left`;
+            }
+            else if (mode === 'zombie') dom.hudSubLabel.textContent = `Wave ${zombieWave}`;
+            else {
+                const best = save.best[bestKey()];
+                dom.hudSubLabel.textContent = `⏱ ${formatTime(use3D() ? p3.timer : obby2.timer)}` + (best ? ` / ${formatTime(best)}` : '');
+            }
+
+            const hp = use3D() ? Math.max(0, Math.ceil(p3.hp)) : Math.max(0, Math.ceil(p2.hp));
+            dom.hudHp.textContent = `${hp}/${getMaxHp()}`;
+            refreshBadges();
+        }
+
+        // ---------- Combat & Rewards ----------
+        function awardXp(amount) {
+            save.xp += amount;
+            while (save.xp >= xpNeeded(save.fighterLevel)) {
+                save.xp -= xpNeeded(save.fighterLevel);
+                save.fighterLevel += 1;
+                playSound('levelUp');
+                showToast(`⭐ Fighter Level Up! Lv.${save.fighterLevel}`);
+            }
+            persistSave();
+            refreshBadges();
+        }
+
+        function triggerSwordHit() {
+            if (mode === 'obby' || fightPaused || !gameRunning || swordCooldown > 0) return;
+            const sword = getSword();
+            swordCooldown = 0.34;
+            swordSwingTimer = 0.2;
+            playSound('swing');
+
+            if (use3D()) {
+                if (slashArcMesh3) slashArcMesh3.material.opacity = 0.85;
+                let hitAny = false;
+
+                for (let i = enemies3.length - 1; i >= 0; i--) {
+                    const e = enemies3[i];
+                    const dx = e.x - p3.x;
+                    const dz = e.z - p3.z;
+                    const dist = Math.hypot(dx, dz);
+                    if (dist > sword.reach + (e.isBoss ? 1.5 : 0.8)) continue;
+
+                    // Strict directional cone check (no 360 circle hit)
+                    const angleToEnemy = vectorToFacingAngle(dx, dz);
+                    const diffAngle = Math.abs(normalizeAngle(angleToEnemy - p3.facingAngle));
+                    if (diffAngle > sword.cone * 0.55) continue;
+
+                    if (!hitAny) playSound('hit');
+                    hitAny = true;
+                    e.hp -= sword.dmg;
+                    const nx = dist > 0.001 ? dx / dist : 0;
+                    const nz = dist > 0.001 ? dz / dist : 1;
+                    e.knockVx = nx * 0.65;
+                    e.knockVz = nz * 0.65;
+
+                    const proj = project3DToScreen(e.x, 2.2, e.z);
+                    spawnDmgPop(`-${sword.dmg}`, proj.x, proj.y, '#fde047');
+
+                    if (e.hp <= 0) {
+                        awardXp(e.xp);
+                        scene3.remove(e.group);
+                        enemies3.splice(i, 1);
+                        if (mode === 'battle') waveKills3 += 1;
+                        else waveKills3 += 1;
+                    }
+                }
+                if (!hitAny) {
+                    const proj = project3DToScreen(p3.x, 2.6, p3.z);
+                    spawnDmgPop('AIM!', proj.x, proj.y, '#94a3b8');
+                }
+            } else {
+                p2.swing = 1;
+                const reach = 92;
+                let hitAny = false;
+                for (let i = enemies2.length - 1; i >= 0; i--) {
+                    const e = enemies2[i];
+                    const dx = (e.x + e.w * 0.5) - (p2.x + p2.w * 0.5);
+                    const dy = Math.abs((e.y + e.h * 0.5) - (p2.y + p2.h * 0.5));
+                    if (dx * p2.facing > -20 && Math.abs(dx) <= reach && dy < 70) {
+                        if (!hitAny) playSound('hit');
+                        hitAny = true;
+                        e.hp -= sword.dmg;
+                        e.knockVx = p2.facing * 9;
+                        spawnDmgPop(`-${sword.dmg}`, e.x + e.w * 0.5, e.y, '#fde047');
+                        if (e.hp <= 0) {
+                            awardXp(e.xp);
+                            enemies2.splice(i, 1);
+                            waveKills2 += 1;
+                        }
+                    }
+                }
+                if (!hitAny) spawnDmgPop('AIM!', p2.x + p2.w * 0.5, p2.y - 12, '#94a3b8');
+            }
+        }
+
+        function damagePlayer(rawDmg) {
+            const armor = getArmor();
+            const dmg = Math.max(1, Math.round(rawDmg * (1 - armor.def)));
+            screenShake = 0.25;
+            playSound('hurt');
+            if (use3D()) {
+                p3.hp -= dmg;
+                const proj = project3DToScreen(p3.x, 2.6, p3.z);
+                spawnDmgPop(`-${dmg}`, proj.x, proj.y, '#fb7185');
+                if (p3.hp <= 0) {
+                    p3.hp = 0;
+                    openOutcome(false, 'You were defeated! Visit the Shop to upgrade armor or retry.');
+                }
+            } else {
+                p2.hp -= dmg;
+                spawnDmgPop(`-${dmg}`, p2.x + p2.w * 0.5, p2.y - 10, '#fb7185');
+                if (p2.hp <= 0) {
+                    p2.hp = 0;
+                    openOutcome(false, 'You were defeated! Visit the Shop to upgrade armor or retry.');
+                }
+            }
+            updateHudLabels();
+        }
+
+        function openOutcome(won, desc) {
+            gameRunning = false;
+            state.running = false;
+            fightPaused = true;
+            state.paused = true;
+            releaseAllInputs();
+            returnToOutcomeAfterShop = false;
+            state.returnToOutcomeAfterShop = false;
+            syncEngineView();
+            document.getElementById('outcome-icon').textContent = won ? '🏆' : '💀';
+            document.getElementById('outcome-title').textContent = won ? 'LEVEL CLEAR!' : 'DEFEATED';
+            document.getElementById('outcome-desc').textContent = desc;
+            document.getElementById('btn-outcome-next').classList.toggle('hidden', !won || mode === 'obby' || (mode === 'battle' && battleLevel >= LEVELS.length));
+            openModal('modal-outcome');
+            playSound(won ? 'win' : 'lose');
+        }
+
+        function returnFromOutcome() {
+            closeModal('modal-outcome');
+            syncEngineView();
+            showScreen('screen-modes');
+        }
+
+        function nextLevel() {
+            syncEngineView();
+            if (mode === 'battle') {
+                startBattleLevel(Math.min(LEVELS.length, battleLevel + 1));
+            } else if (mode === 'zombie') {
+                zombieWave += 1;
+                state.zombieWave = zombieWave;
+                startZombieMode(zombieWave);
+            }
+        }
+
+        function restartLevel() {
+            syncEngineView();
+            if (mode === 'battle') startBattleLevel(battleLevel);
+            else if (mode === 'zombie') startZombieMode(zombieWave);
+            else startObbyMode();
+        }
+
+        // ---------- Modals & Shop Flow ----------
+        function openModal(id) {
+            const el = document.getElementById(id);
+            if (el) el.classList.add('open');
+        }
+        function closeModal(id) {
+            const el = document.getElementById(id);
+            if (el) el.classList.remove('open');
+        }
+
+        function openShopFrom(fromOutcome) {
+            returnToOutcomeAfterShop = Boolean(fromOutcome);
+            state.returnToOutcomeAfterShop = returnToOutcomeAfterShop;
+            fightPaused = true;
+            state.paused = true;
+            releaseAllInputs();
+            if (fromOutcome) closeModal('modal-outcome');
+            closeModal('modal-levels');
+            syncEngineView();
+            renderShop();
+            openModal('modal-shop');
+        }
+
+        function closeShop() {
+            closeModal('modal-shop');
+            syncEngineView();
+            if (returnToOutcomeAfterShop) {
+                returnToOutcomeAfterShop = false;
+                state.returnToOutcomeAfterShop = false;
+                openModal('modal-outcome');
+            } else if (gameRunning) {
+                fightPaused = false;
+                state.paused = false;
+            }
+        }
+
+        function renderShop() {
+            refreshBadges();
+            const swordList = document.getElementById('shop-swords');
+            const armorList = document.getElementById('shop-armors');
+            swordList.innerHTML = '';
+            armorList.innerHTML = '';
+
+            SWORDS.forEach(s => {
+                const owned = save.ownedSwords.includes(s.id);
+                const eq = save.equippedSword === s.id;
+                const row = document.createElement('div');
+                row.className = 'flex items-center justify-between p-2.5 rounded-2xl bg-slate-800 border border-white/10';
+                row.innerHTML = `
+                    <div>
+                        <div class="font-black text-sm">${s.name}</div>
+                        <div class="text-xs text-slate-300">DMG ${s.dmg} • Cost ${s.cost} Wins</div>
+                    </div>
+                `;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'px-3 py-1.5 rounded-xl font-black text-xs ' + (
+                    eq ? 'bg-emerald-500 text-slate-950' :
+                    owned ? 'bg-sky-500 text-white' :
+                    save.wins >= s.cost ? 'bg-amber-400 text-slate-950' : 'bg-slate-700 text-slate-400'
+                );
+                btn.textContent = eq ? 'Equipped' : owned ? 'Equip' : 'Buy';
+                btn.addEventListener('click', () => {
+                    if (owned) {
+                        save.equippedSword = s.id;
+                    } else if (save.wins >= s.cost) {
+                        save.wins -= s.cost;
+                        save.ownedSwords.push(s.id);
+                        save.equippedSword = s.id;
+                        playSound('buy');
+                    } else {
+                        showToast('Not enough Wins!');
+                        return;
+                    }
+                    persistSave();
+                    refreshPlayerGear3D();
+                    renderShop();
+                });
+                row.appendChild(btn);
+                swordList.appendChild(row);
+            });
+
+            ARMORS.forEach(a => {
+                const owned = save.ownedArmors.includes(a.id);
+                const eq = save.equippedArmor === a.id;
+                const row = document.createElement('div');
+                row.className = 'flex items-center justify-between p-2.5 rounded-2xl bg-slate-800 border border-white/10';
+                row.innerHTML = `
+                    <div>
+                        <div class="font-black text-sm">${a.name}</div>
+                        <div class="text-xs text-slate-300">+${a.bonusHp} HP • ${Math.round(a.def * 100)}% DEF • Cost ${a.cost} Wins</div>
+                    </div>
+                `;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'px-3 py-1.5 rounded-xl font-black text-xs ' + (
+                    eq ? 'bg-emerald-500 text-slate-950' :
+                    owned ? 'bg-sky-500 text-white' :
+                    save.wins >= a.cost ? 'bg-amber-400 text-slate-950' : 'bg-slate-700 text-slate-400'
+                );
+                btn.textContent = eq ? 'Equipped' : owned ? 'Equip' : 'Buy';
+                btn.addEventListener('click', () => {
+                    if (owned) {
+                        save.equippedArmor = a.id;
+                    } else if (save.wins >= a.cost) {
+                        save.wins -= a.cost;
+                        save.ownedArmors.push(a.id);
+                        save.equippedArmor = a.id;
+                        playSound('buy');
+                    } else {
+                        showToast('Not enough Wins!');
+                        return;
+                    }
+                    persistSave();
+                    refreshPlayerGear3D();
+                    const maxHp = getMaxHp();
+                    // Changing armor never heals. Extra HP arrives at the start of the next level.
+                    p3.hp = Math.min(maxHp, p3.hp);
+                    p2.hp = Math.min(maxHp, p2.hp);
+                    updateHudLabels();
+                    renderShop();
+                });
+                row.appendChild(btn);
+                armorList.appendChild(row);
+            });
+        }
+
+        function openLevelsModal() {
+            openLevelSelect();
+        }
+
+        function openLevelSelect() {
+            fightPaused = true;
+            state.paused = true;
+            releaseAllInputs();
+            syncEngineView();
+            const grid = document.getElementById('levels-grid');
+            grid.innerHTML = '';
+            LEVELS.forEach(cfg => {
+                const locked = cfg.level > save.unlockedLevel || save.fighterLevel < cfg.reqFighterLvl;
+                const tile = document.createElement('button');
+                tile.type = 'button';
+                tile.className = 'p-3 rounded-2xl border text-left font-black ' + (
+                    locked ? 'bg-slate-800/60 border-slate-700 text-slate-500' : 'bg-indigo-700 border-indigo-300 text-white btn-3d'
+                );
+                tile.innerHTML = `
+                    <div class="text-sm">${cfg.label}</div>
+                    <div class="text-[11px] font-bold opacity-85">+${cfg.winsReward} Wins • Req Lv.${cfg.reqFighterLvl}</div>
+                `;
+                if (!locked) {
+                    tile.addEventListener('click', () => {
+                        closeModal('modal-levels');
+                        startBattleLevel(cfg.level);
+                    });
+                }
+                grid.appendChild(tile);
+            });
+            openModal('modal-levels');
+        }
+
+        // ---------- Projection & Frame Loops ----------
+        function project3DToScreen(x, y, z) {
+            if (!threeReady || !camera3) return { x: window.innerWidth * 0.5, y: window.innerHeight * 0.4 };
+            const v = new THREE.Vector3(x, y, z).project(camera3);
+            return {
+                x: (v.x * 0.5 + 0.5) * window.innerWidth,
+                y: (-v.y * 0.5 + 0.5) * window.innerHeight
+            };
+        }
+
+        function update3D(dt, dtSec) {
+            if (normalizeEngine(state.engine) !== '3d' || !threeReady || !playerGroup3) return;
+
+            if (input.aimLeft) p3.facingAngle = normalizeAngle(p3.facingAngle + 3.2 * dtSec);
+            if (input.aimRight) p3.facingAngle = normalizeAngle(p3.facingAngle - 3.2 * dtSec);
+
+            let mx = 0, mz = 0;
+            if (joy.active && (Math.abs(joy.x) > 0.08 || Math.abs(joy.y) > 0.08)) {
+                mx = joy.x;
+                mz = joy.y;
+            } else {
+                if (input.left) mx -= 1;
+                if (input.right) mx += 1;
+                if (input.up) mz -= 1;
+                if (input.down) mz += 1;
+            }
+
+            const speed = 0.21 * dt;
+            if (mx !== 0 || mz !== 0) {
+                const len = Math.hypot(mx, mz);
+                const mag = Math.min(1, len);
+                mx = (mx / len) * mag;
+                mz = (mz / len) * mag;
+                p3.x += mx * speed;
+                p3.z += mz * speed;
+                if (!isAimDragging3d) {
+                    const targetFacing = vectorToFacingAngle(mx, mz);
+                    p3.facingAngle = normalizeAngle(p3.facingAngle + normalizeAngle(targetFacing - p3.facingAngle) * Math.min(1, 0.28 * dt));
+                }
+            }
+
+            if (jumpQueued && p3.onGround) {
+                p3.vy = 0.34;
+                playSound('jump');
+                p3.onGround = false;
+            }
+            jumpQueued = false;
+
+            p3.vy -= 0.018 * dt;
+            p3.y += p3.vy * dt;
+
+            if (mode === 'obby') {
+                let landed = false;
+                let goalReached = false;
+                let standingOn = null;
+                p3.timer += dtSec;
+                for (const b of obbyBlocks3) {
+                    let moveX = b.baseX;
+                    if (b.isMoving) {
+                        moveX = b.baseX + Math.sin(p3.timer * 2 + b.phase) * 3.4;
+                        // Standing on it? Ride along with the block
+                        if (ridingBlock3 === b) p3.x += moveX - b.mesh.position.x;
+                        b.mesh.position.x = moveX;
+                    }
+                    const dx = Math.abs(p3.x - b.mesh.position.x);
+                    const dz = Math.abs(p3.z - b.mesh.position.z);
+                    const topY = b.mesh.position.y + 0.5;
+                    if (dx < 2.85 && dz < 2.85 && p3.y >= topY - 0.6 && p3.y <= topY + 0.55 && p3.vy <= 0) {
+                        p3.y = topY;
+                        p3.vy = 0;
+                        p3.onGround = true;
+                        landed = true;
+                        standingOn = b;
+                        if (b.flag && b.index > p3.checkpoint.index) {
+                            p3.checkpoint = { x: b.baseX, y: topY, z: b.baseZ, index: b.index };
+                            b.flag.material.color.set(0x22c55e);
+                            playSound('checkpoint');
+                            showToast('🚩 Checkpoint!');
+                        }
+                        if (b.isGoal) goalReached = true;
+                        if (b.isCrumble && b.crumbleTimer === 0) b.crumbleTimer = 0.65;
+                    }
+                    if (b.crumbleTimer > 0) {
+                        b.crumbleTimer -= dtSec;
+                        b.mesh.position.x = moveX + (b.isMoving ? 0 : (Math.random() - 0.5) * 0.18);
+                        b.mesh.position.y = b.baseY - (b.isMoving ? Math.random() * 0.1 : 0);
+                        if (b.crumbleTimer <= 0) {
+                            b.crumbleTimer = 0; // so it can crumble again after respawning
+                            b.mesh.position.y = -20;
+                            b.respawnTimer = 2.4;
+                        }
+                    } else if (b.respawnTimer > 0) {
+                        b.respawnTimer -= dtSec;
+                        if (b.respawnTimer <= 0) b.mesh.position.set(b.baseX, b.baseY, b.baseZ);
+                    }
+                }
+                ridingBlock3 = standingOn;
+                if (!landed) p3.onGround = false;
+                if (p3.y < -8) {
+                    p3.deaths += 1;
+                    playSound('fall');
+                    p3.x = p3.checkpoint.x; p3.y = p3.checkpoint.y + 1; p3.z = p3.checkpoint.z;
+                    p3.vy = 0;
+                    showToast(`Respawned! Deaths: ${p3.deaths}`);
+                }
+                if (goalReached) {
+                    finishObby(p3.timer);
+                }
+            } else {
+                if (p3.y <= 0) { p3.y = 0; p3.vy = 0; p3.onGround = true; }
+                const rDist = Math.hypot(p3.x, p3.z);
+                if (rDist > 16.5) {
+                    p3.x = (p3.x / rDist) * 16.5;
+                    p3.z = (p3.z / rDist) * 16.5;
+                }
+
+                if (mode === 'zombie') {
+                    spawnTimer3 -= dtSec;
+                    if (spawnTimer3 <= 0 && enemies3.length < 10) {
+                        spawnTimer3 = Math.max(0.85, 2.2 - zombieWave * 0.12);
+                        spawnEnemy3D(Math.random() < 0.3 ? 'big' : 'small');
+                    }
+                }
+
+                spreadEnemies3D(dt);
+                for (let i = enemies3.length - 1; i >= 0; i--) {
+                    const e = enemies3[i];
+                    e.hitCd = Math.max(0, e.hitCd - dtSec);
+                    e.x += e.knockVx * dt;
+                    e.z += e.knockVz * dt;
+                    e.knockVx *= 0.85;
+                    e.knockVz *= 0.85;
+
+                    const dx = p3.x - e.x;
+                    const dz = p3.z - e.z;
+                    const dist = Math.hypot(dx, dz) || 1;
+                    if (dist > 1.2) {
+                        e.x += (dx / dist) * e.speed * dt;
+                        e.z += (dz / dist) * e.speed * dt;
+                    } else if (e.hitCd <= 0) {
+                        e.hitCd = 0.9;
+                        damagePlayer(e.dmg);
+                    }
+
+                    e.group.position.set(e.x, 0, e.z);
+                    e.group.lookAt(p3.x, 0, p3.z);
+                    // Keep the health bar facing the camera
+                    e.bar.quaternion.copy(e.group.quaternion).invert().multiply(camera3.quaternion);
+                    const ratio = Math.max(0, e.hp / e.maxHp);
+                    e.barFill.scale.x = Math.max(0.001, ratio);
+                }
+
+                if (mode === 'battle' && battleQueue3.length > 0) {
+                    nextGroupTimer3 -= dtSec;
+                    if (enemies3.length === 0 || (nextGroupTimer3 <= 0 && enemies3.length <= 2)) spawnNextGroup3D();
+                }
+
+                if (mode === 'battle' && enemies3.length === 0) {
+                    const cfg = LEVELS[battleLevel - 1] || LEVELS[0];
+                    save.wins += cfg.winsReward;
+                    if (battleLevel >= save.unlockedLevel && battleLevel < LEVELS.length) {
+                        save.unlockedLevel = battleLevel + 1;
+                    }
+                    persistSave();
+                    openOutcome(true, `Cleared ${cfg.label}! Earned +${cfg.winsReward} Wins.`);
+                } else if (mode === 'zombie' && waveKills3 >= zombieWave * 6) {
+                    save.wins += 1;
+                    zombieWave += 1;
+                    state.zombieWave = zombieWave;
+                    waveKills3 = 0;
+                    persistSave();
+                    showToast(`🧟 Wave ${zombieWave - 1} Cleared! +1 Win`);
+                }
+            }
+
+            playerGroup3.position.set(p3.x, p3.y, p3.z);
+            playerGroup3.rotation.y = p3.facingAngle;
+
+            if (swordSwingTimer > 0) {
+                swordSwingTimer -= dtSec;
+                swordPivot3.rotation.y = Math.sin((1 - swordSwingTimer / 0.2) * Math.PI) * 1.3;
+                if (slashArcMesh3) slashArcMesh3.material.opacity = Math.max(0, swordSwingTimer / 0.2) * 0.85;
+            } else {
+                swordPivot3.rotation.y = 0;
+                if (slashArcMesh3) slashArcMesh3.material.opacity = 0;
+            }
+
+            const shakeX = screenShake > 0 ? (Math.random() - 0.5) * 0.6 : 0;
+            const shakeY = screenShake > 0 ? (Math.random() - 0.5) * 0.6 : 0;
+            camera3.position.set(p3.x + shakeX, p3.y + 13.5 + shakeY, p3.z + 14.5);
+            camera3.lookAt(p3.x, p3.y + 1.0, p3.z);
+            renderer3.render(scene3, camera3);
+        }
+
+        function update2D(dt, dtSec) {
+            if (!ctx2d) return;
+            const w = window.innerWidth || 800;
+            const h = window.innerHeight || 600;
+            ctx2d.clearRect(0, 0, w, h);
+
+            // Sky gradient
+            const grad = ctx2d.createLinearGradient(0, 0, 0, h);
+            grad.addColorStop(0, mode === 'zombie' ? '#14532d' : '#0ea5e9');
+            grad.addColorStop(1, mode === 'zombie' ? '#052e16' : '#1e3a8a');
+            ctx2d.fillStyle = grad;
+            ctx2d.fillRect(0, 0, w, h);
+
+            const move = (input.right ? 1 : 0) - (input.left ? 1 : 0);
+            if (move !== 0) {
+                p2.vx = move * 5.2;
+                p2.facing = move;
+            } else {
+                p2.vx *= 0.78;
+            }
+            if (jumpQueued && p2.onGround) {
+                p2.vy = -12.5;
+                playSound('jump');
+                p2.onGround = false;
+            }
+            jumpQueued = false;
+
+            p2.vy += 0.62 * dt;
+            p2.x += p2.vx * dt;
+            p2.y += p2.vy * dt;
+
+            if (mode === 'obby') {
+                const camX = p2.x - w * 0.3;
+                // Fit the course to any screen height, following the player up and down
+                const camY = h * 0.5 - 330 + (330 - Math.max(150, Math.min(400, p2.y))) * 0.6;
+                ctx2d.save();
+                ctx2d.translate(-camX, camY);
+
+                obby2.timer += dtSec;
+                const stick = p2.onGround ? 4 : 0; // keeps feet on blocks that move down
+                p2.onGround = false;
+                for (const plat of obby2.platforms) {
+                    if (plat.moving) plat.y = plat.baseY + Math.sin(obby2.timer * 2.5 + plat.phase) * 34;
+                    ctx2d.fillStyle = plat.color;
+                    ctx2d.fillRect(plat.x, plat.y, plat.w, plat.h);
+                    if (plat.checkpoint) {
+                        const fx = plat.x + plat.w * 0.5;
+                        ctx2d.fillStyle = '#f8fafc';
+                        ctx2d.fillRect(fx, plat.y - 52, 4, 52);
+                        ctx2d.fillStyle = plat.reached ? '#22c55e' : '#ef4444';
+                        ctx2d.fillRect(fx + 4, plat.y - 52, 26, 17);
+                    }
+                    if (p2.x + p2.w > plat.x && p2.x < plat.x + plat.w &&
+                        p2.y + p2.h >= plat.y - stick && p2.y + p2.h <= plat.y + plat.h + 14 && p2.vy >= 0) {
+                        p2.y = plat.y - p2.h;
+                        p2.vy = 0;
+                        p2.onGround = true;
+                        if (plat.checkpoint && !plat.reached) {
+                            // Reaching a flag also counts any flag behind it
+                            obby2.platforms.forEach(q => { if (q.checkpoint && q.x <= plat.x) q.reached = true; });
+                            obby2.spawnX = plat.x + 20;
+                            obby2.spawnY = plat.y - p2.h - 20;
+                            playSound('checkpoint');
+                            showToast('🚩 Checkpoint!');
+                        }
+                    }
+                }
+                if (obby2.goal) {
+                    ctx2d.fillStyle = '#facc15';
+                    ctx2d.fillRect(obby2.goal.x, obby2.goal.y, obby2.goal.w, obby2.goal.h);
+                    if (p2.x + p2.w > obby2.goal.x && p2.x < obby2.goal.x + obby2.goal.w &&
+                        p2.y + p2.h > obby2.goal.y && p2.y < obby2.goal.y + obby2.goal.h) {
+                        ctx2d.restore();
+                        finishObby(obby2.timer);
+                        return;
+                    }
+                }
+                if (p2.y > 640) {
+                    obby2.deaths += 1;
+                    p2.x = obby2.spawnX; p2.y = obby2.spawnY; p2.vx = 0; p2.vy = 0;
+                    playSound('fall');
+                    showToast(`Respawned! Deaths: ${obby2.deaths}`);
+                }
+                drawPlayer2D(p2);
+                ctx2d.restore();
+            } else {
+                const groundY = h - 95;
+                ctx2d.fillStyle = '#1e293b';
+                ctx2d.fillRect(0, groundY, w, 120);
+                p2.x = Math.max(20, Math.min(w - p2.w - 20, p2.x));
+                if (p2.y + p2.h >= groundY) {
+                    p2.y = groundY - p2.h;
+                    p2.vy = 0;
+                    p2.onGround = true;
+                }
+
+                if (mode === 'zombie') {
+                    spawnTimer2 -= dtSec;
+                    if (spawnTimer2 <= 0 && enemies2.length < 9) {
+                        spawnTimer2 = Math.max(0.9, 2.2 - zombieWave * 0.12);
+                        spawnEnemy2D(Math.random() < 0.3 ? 'big' : 'small');
+                    }
+                }
+
+                spreadEnemies2D(dt);
+                for (let i = enemies2.length - 1; i >= 0; i--) {
+                    const e = enemies2[i];
+                    e.hitCd = Math.max(0, e.hitCd - dtSec);
+                    e.x += e.knockVx * dt;
+                    e.knockVx *= 0.84;
+                    const dir = p2.x > e.x ? 1 : -1;
+                    e.x += dir * e.speed * dt;
+                    e.y = groundY - e.h;
+
+                    if (Math.abs((p2.x + p2.w * 0.5) - (e.x + e.w * 0.5)) < 36 && e.hitCd <= 0) {
+                        e.hitCd = 0.9;
+                        damagePlayer(e.dmg);
+                    }
+
+                    drawMonster2D(e, dir);
+                    ctx2d.fillStyle = '#ef4444';
+                    ctx2d.fillRect(e.x, e.y - (e.isBoss ? 24 : 14), e.w * Math.max(0, e.hp / e.maxHp), 6);
+                }
+
+                drawPlayer2D(p2);
+
+                if (mode === 'battle' && enemies2.length === 0) {
+                    const cfg = LEVELS[battleLevel - 1] || LEVELS[0];
+                    save.wins += cfg.winsReward;
+                    if (battleLevel >= save.unlockedLevel && battleLevel < LEVELS.length) save.unlockedLevel = battleLevel + 1;
+                    persistSave();
+                    openOutcome(true, `Cleared ${cfg.label}! Earned +${cfg.winsReward} Wins.`);
+                } else if (mode === 'zombie' && waveKills2 >= zombieWave * 6) {
+                    save.wins += 1;
+                    zombieWave += 1;
+                    state.zombieWave = zombieWave;
+                    waveKills2 = 0;
+                    persistSave();
+                    showToast(`🧟 Wave ${zombieWave - 1} Cleared! +1 Win`);
+                }
+            }
+        }
+
+        function drawMonster2D(e, dir) {
+            const skin = e.isZombie ? (e.isBig ? '#4d7c0f' : '#65a30d') : (e.isBoss ? '#b91c1c' : e.isBig ? '#dc2626' : '#22c55e');
+            const u = e.w / 32; // size compared with a small goblin
+            const cx = e.x + e.w * 0.5;
+            const headH = e.h * 0.52;
+            const box = (color, x, y, w, h) => {
+                ctx2d.fillStyle = color;
+                ctx2d.fillRect(dir > 0 ? cx + x * u : cx - (x + w) * u, y, w * u, h);
+            };
+            const clothes = e.isZombie ? '#475569' : '#78350f';
+            const step = Math.sin(performance.now() * 0.014 + e.maxHp + e.w) * 2 * u;
+            box(clothes, -10 + step / u, e.y + e.h * 0.82, 8, e.h * 0.18);        // legs
+            box(clothes, 2 - step / u, e.y + e.h * 0.82, 8, e.h * 0.18);
+            box(clothes, -11, e.y + headH, 22, e.h * 0.34);                       // body
+            box(skin, -14, e.y, 28, headH);                                       // head
+            if (!e.isZombie) {                                                    // pointy ear
+                ctx2d.fillStyle = skin;
+                ctx2d.beginPath();
+                ctx2d.moveTo(cx - dir * 12 * u, e.y + headH * 0.25);
+                ctx2d.lineTo(cx - dir * 24 * u, e.y + headH * 0.02);
+                ctx2d.lineTo(cx - dir * 12 * u, e.y + headH * 0.65);
+                ctx2d.fill();
+            }
+            box(e.isZombie ? '#ffffff' : '#fde047', 0, e.y + headH * 0.22, 5, headH * 0.3); // eyes
+            box(e.isZombie ? '#ffffff' : '#fde047', 8, e.y + headH * 0.22, 5, headH * 0.3);
+            box('#0f172a', 2.5, e.y + headH * 0.32, 2.5, headH * 0.2);
+            box('#0f172a', 10.5, e.y + headH * 0.32, 2.5, headH * 0.2);
+            box('#0f172a', 1, e.y + headH * 0.7, 12, headH * 0.16);               // mouth
+            box('#ffffff', 4, e.y + headH * 0.7, 2.5, headH * 0.1);               // tooth
+            if (e.isZombie) box(skin, 2, e.y + headH + e.h * 0.05, 19, e.h * 0.12); // arm reaching forward
+            else box(skin, -3, e.y + headH + e.h * 0.03, 6, e.h * 0.26);            // arm
+            if (e.isBoss) {                                                       // crown
+                box('#facc15', -12, e.y - 6, 24, 7);
+                [-12, -2.5, 7].forEach(x => box('#facc15', x, e.y - 12, 5, 7));
+            }
+        }
+
+        function drawPlayer2D(p) {
+            const armor = getArmor();
+            const sword = getSword();
+            ctx2d.fillStyle = armor.color;
+            ctx2d.fillRect(p.x, p.y + 12, p.w, p.h - 12);
+            ctx2d.fillStyle = '#3b82f6';
+            ctx2d.fillRect(p.x + 3, p.y, p.w - 6, 16);
+
+            // Sword
+            ctx2d.save();
+            ctx2d.translate(p.x + p.w * 0.5, p.y + 24);
+            if (p.swing > 0) {
+                ctx2d.rotate(p.facing * p.swing * 1.1);
+                p.swing = Math.max(0, p.swing - 0.14);
+            }
+            ctx2d.fillStyle = sword.color;
+            ctx2d.fillRect(p.facing > 0 ? 12 : -44, -4, 32, 8);
+            ctx2d.restore();
+        }
+
+        // ---------- Main Loop ----------
+        let lastTime = performance.now();
+        function loop(now) {
+            const dtSec = Math.min(0.05, (now - lastTime) / 1000);
+            const dt = dtSec * 60;
+            lastTime = now;
+
+            screenShake = Math.max(0, screenShake - dtSec);
+            swordCooldown = Math.max(0, swordCooldown - dtSec);
+
+            if (gameRunning && !fightPaused) {
+                if (normalizeEngine(state.engine) === '3d' && threeReady) update3D(dt, dtSec);
+                else update2D(dt, dtSec);
+                updateHudLabels();
+            } else if (threeReady && renderer3 && scene3 && camera3 && normalizeEngine(state.engine) === '3d' && dom.gameLayer.classList.contains('active')) {
+                renderer3.render(scene3, camera3);
+            }
+
+            requestAnimationFrame(loop);
+        }
+
+        // ---------- Defensive DOM Binding ----------
+        function bindHold(el, key) {
+            if (!el) return;
+            const down = (e) => { e.preventDefault(); input[key] = true; };
+            const up = (e) => { e.preventDefault(); input[key] = false; };
+            el.addEventListener('pointerdown', down);
+            el.addEventListener('pointerup', up);
+            el.addEventListener('pointercancel', up);
+            el.addEventListener('pointerleave', up);
+        }
+
+        function setJoystickFromPointer(clientX, clientY) {
+            if (!dom.joystickZone || !dom.joystickKnob) return;
+            const rect = dom.joystickZone.getBoundingClientRect();
+            const cx = rect.left + rect.width * 0.5;
+            const cy = rect.top + rect.height * 0.5;
+            let dx = clientX - cx;
+            let dy = clientY - cy;
+            const dist = Math.hypot(dx, dy);
+            if (dist > joy.maxRadius) {
+                dx = (dx / dist) * joy.maxRadius;
+                dy = (dy / dist) * joy.maxRadius;
+            }
+            joy.x = dx / joy.maxRadius;
+            joy.y = dy / joy.maxRadius;
+            dom.joystickKnob.style.transform = `translate(${dx}px, ${dy}px)`;
+        }
+
+        function resetJoystick() {
+            joy.active = false;
+            joy.pointerId = null;
+            joy.x = 0;
+            joy.y = 0;
+            if (dom.joystickZone) dom.joystickZone.classList.remove('active');
+            if (dom.joystickKnob) dom.joystickKnob.style.transform = 'translate(0px, 0px)';
+        }
+
+        // Let go of every key/button so nothing stays stuck between levels
+        function releaseAllInputs() {
+            Object.keys(input).forEach(k => { input[k] = false; });
+            jumpQueued = false;
+            isAimDragging3d = false;
+            resetJoystick();
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            dom = {
+                dimSaveSummary: document.getElementById('dim-save-summary'),
+                modeDimBadge: document.getElementById('mode-dim-badge'),
+                modeWinsBadge: document.getElementById('mode-wins-badge'),
+                modeLvlBadge: document.getElementById('mode-lvl-badge'),
+                shopWins: document.getElementById('shop-wins'),
+                shopFlvl: document.getElementById('shop-flvl'),
+                gameLayer: document.getElementById('game-layer'),
+                canvas2d: document.getElementById('canvas-2d'),
+                canvas3dWrap: document.getElementById('canvas-3d-wrap'),
+                dmgLayer: document.getElementById('dmg-layer'),
+                dpad3d: document.getElementById('dpad-3d'),
+                run2d: document.getElementById('run-2d'),
+                joystickZone: document.getElementById('joystick-zone'),
+                joystickKnob: document.getElementById('joystick-knob'),
+                btnHit: document.getElementById('btn-hit'),
+                hudModeLabel: document.getElementById('hud-mode-label'),
+                hudSubLabel: document.getElementById('hud-sub-label'),
+                hudHp: document.getElementById('hud-hp'),
+                hudWins: document.getElementById('hud-wins'),
+                hudFlvl: document.getElementById('hud-flvl'),
+                hudDiff: document.getElementById('btn-hud-diff'),
+                hudLevels: document.getElementById('btn-hud-levels'),
+                toast: document.getElementById('toast')
+            };
+
+            ctx2d = dom.canvas2d.getContext('2d');
+            const resize = () => {
+                const w = window.innerWidth || 800;
+                const h = window.innerHeight || 600;
+                dom.canvas2d.width = w;
+                dom.canvas2d.height = h;
+                if (threeReady && renderer3 && camera3) {
+                    camera3.aspect = w / h;
+                    camera3.updateProjectionMatrix();
+                    renderer3.setSize(w, h);
+                }
+            };
+            resize();
+            window.addEventListener('resize', resize);
+            syncEngineView();
+            refreshBadges();
+
+            // Dimension buttons
+            document.getElementById('btn-choose-3d').addEventListener('click', () => {
+                setEngine('3d');
+                showScreen('screen-modes');
+                if (!threeReady) showToast('3D is not available here, playing in 2D');
+            });
+            document.getElementById('btn-choose-2d').addEventListener('click', () => {
+                setEngine('2d');
+                showScreen('screen-modes');
+            });
+            document.getElementById('btn-back-dimension').addEventListener('click', () => {
+                syncEngineView();
+                showScreen('screen-dimension');
+            });
+            const resetBtn = document.getElementById('btn-reset-save');
+            let resetTimer = null;
+            const disarmReset = () => {
+                clearTimeout(resetTimer);
+                resetTimer = null;
+                resetBtn.textContent = 'Reset Save';
+                resetBtn.style.background = '';
+            };
+            resetBtn.addEventListener('click', () => {
+                if (!resetTimer) {
+                    // First tap only asks. The second tap within 4 seconds erases.
+                    resetBtn.textContent = 'Erase everything? Tap again';
+                    resetBtn.style.background = '#dc2626';
+                    resetTimer = setTimeout(disarmReset, 4000);
+                    return;
+                }
+                disarmReset();
+                const keepEngine = normalizeEngine(state.engine);
+                save = defaultSave();
+                save.engine = keepEngine;
+                state.engine = keepEngine;
+                dimension = keepEngine;
+                persistSave();
+                syncEngineView();
+                refreshBadges();
+                state.zombieWave = zombieWave = 1;
+                state.battleLevel = battleLevel = 1;
+                showSoundState();
+                showToast('Save reset!');
+            });
+
+            // Mode buttons
+            document.getElementById('btn-mode-battle').addEventListener('click', () => startBattleLevel(save.unlockedLevel));
+            document.getElementById('btn-mode-zombie').addEventListener('click', () => startZombieMode(1));
+            document.getElementById('btn-mode-obby').addEventListener('click', () => startObbyMode());
+
+            // Sound: browsers only allow it after the first tap or key press
+            window.addEventListener('pointerup', unlockAudio);
+            window.addEventListener('keydown', unlockAudio);
+            const soundBtn = document.getElementById('btn-hud-sound');
+            const showSoundState = () => { soundBtn.textContent = save.muted ? '🔇' : '🔊'; };
+            showSoundState();
+            soundBtn.addEventListener('click', () => {
+                save.muted = !save.muted;
+                persistSave();
+                showSoundState();
+                soundBtn.blur();
+            });
+
+            // HUD buttons
+            document.getElementById('btn-hud-menu').addEventListener('click', () => {
+                resetJoystick();
+                gameRunning = false;
+                state.running = false;
+                fightPaused = false;
+                state.paused = false;
+                syncEngineView();
+                showScreen('screen-modes');
+            });
+            document.getElementById('btn-hud-diff').addEventListener('click', () => {
+                const order = ['easy', 'medium', 'hard'];
+                save.obbyDiff = order[(order.indexOf(save.obbyDiff) + 1) % order.length];
+                persistSave();
+                startObbyMode();
+            });
+            document.getElementById('btn-hud-levels').addEventListener('click', openLevelSelect);
+            document.getElementById('btn-hud-shop').addEventListener('click', () => openShopFrom(false));
+
+            // Screens & Modals Shop/Levels buttons
+            document.getElementById('btn-open-shop-dim').addEventListener('click', () => openShopFrom(false));
+            document.getElementById('btn-open-shop-modes').addEventListener('click', () => openShopFrom(false));
+            document.getElementById('btn-open-levels').addEventListener('click', openLevelSelect);
+            document.getElementById('btn-close-levels').addEventListener('click', () => {
+                closeModal('modal-levels');
+                syncEngineView();
+                if (gameRunning) {
+                    fightPaused = false;
+                    state.paused = false;
+                }
+            });
+            document.getElementById('btn-close-shop').addEventListener('click', closeShop);
+
+            // Outcome modal buttons
+            document.getElementById('btn-outcome-next').addEventListener('click', nextLevel);
+            document.getElementById('btn-outcome-retry').addEventListener('click', restartLevel);
+            document.getElementById('btn-outcome-shop').addEventListener('click', () => openShopFrom(true));
+            document.getElementById('btn-outcome-levels').addEventListener('click', openLevelSelect);
+            document.getElementById('btn-outcome-menu').addEventListener('click', returnFromOutcome);
+
+            // Movement & Action bindings
+            bindHold(document.getElementById('btn-2d-left'), 'left');
+            bindHold(document.getElementById('btn-2d-right'), 'right');
+            document.querySelectorAll('.ctrl-dir').forEach(btn => {
+                bindHold(btn, btn.dataset.dir);
+            });
+            document.getElementById('btn-jump').addEventListener('pointerdown', (e) => {
+                e.preventDefault();
+                jumpQueued = true;
+            });
+            dom.btnHit.addEventListener('pointerdown', (e) => {
+                e.preventDefault();
+                triggerSwordHit();
+            });
+
+            // 3D Virtual Thumbstick
+            if (dom.joystickZone) {
+                dom.joystickZone.addEventListener('pointerdown', (e) => {
+                    e.preventDefault();
+                    joy.active = true;
+                    joy.pointerId = e.pointerId;
+                    dom.joystickZone.classList.add('active');
+                    dom.joystickZone.setPointerCapture(e.pointerId);
+                    setJoystickFromPointer(e.clientX, e.clientY);
+                });
+                dom.joystickZone.addEventListener('pointermove', (e) => {
+                    if (!joy.active || e.pointerId !== joy.pointerId) return;
+                    e.preventDefault();
+                    setJoystickFromPointer(e.clientX, e.clientY);
+                });
+                const endJoy = (e) => {
+                    if (joy.active && e.pointerId === joy.pointerId) resetJoystick();
+                };
+                dom.joystickZone.addEventListener('pointerup', endJoy);
+                dom.joystickZone.addEventListener('pointercancel', endJoy);
+            }
+
+            // Drag-to-aim in 3D
+            dom.canvas3dWrap.addEventListener('pointerdown', (e) => {
+                if (normalizeEngine(state.engine) !== '3d' || !gameRunning) return;
+                if (isAimDragging3d) return;
+                isAimDragging3d = true;
+                aimPointerId = e.pointerId;
+                lastAimPointerX = e.clientX;
+            });
+            window.addEventListener('pointermove', (e) => {
+                if (!isAimDragging3d || e.pointerId !== aimPointerId) return;
+                const dx = e.clientX - lastAimPointerX;
+                lastAimPointerX = e.clientX;
+                p3.facingAngle = normalizeAngle(p3.facingAngle - dx * 0.012);
+            });
+            const endAim = (e) => { if (e.pointerId === aimPointerId) isAimDragging3d = false; };
+            window.addEventListener('pointerup', endAim);
+            window.addEventListener('pointercancel', endAim);
+            window.addEventListener('blur', releaseAllInputs);
+
+            // Keyboard controls
+            window.addEventListener('keydown', (e) => {
+                const k = e.key.toLowerCase();
+                if (k === 'a' || e.key === 'ArrowLeft') input.left = true;
+                if (k === 'd' || e.key === 'ArrowRight') input.right = true;
+                if (k === 'w' || e.key === 'ArrowUp') input.up = true;
+                if (k === 's' || e.key === 'ArrowDown') input.down = true;
+                if (k === 'q') input.aimLeft = true;
+                if (k === 'e') input.aimRight = true;
+                if (e.code === 'Space') { e.preventDefault(); jumpQueued = true; }
+                if (k === 'j' || k === 'f') triggerSwordHit();
+            });
+            window.addEventListener('keyup', (e) => {
+                const k = e.key.toLowerCase();
+                if (k === 'a' || e.key === 'ArrowLeft') input.left = false;
+                if (k === 'd' || e.key === 'ArrowRight') input.right = false;
+                if (k === 'w' || e.key === 'ArrowUp') input.up = false;
+                if (k === 's' || e.key === 'ArrowDown') input.down = false;
+                if (k === 'q') input.aimLeft = false;
+                if (k === 'e') input.aimRight = false;
+            });
+
+            requestAnimationFrame(loop);
+        });
+    })();
+    </script>
+</body>
+</html>
